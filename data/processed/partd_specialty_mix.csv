@@ -1,0 +1,764 @@
+Brnd_Name,Prscrbr_Type,total_claims,prescriber_count
+Actos,Family Practice,86,6
+Actos,Internal Medicine,36,3
+Actos,Endocrinology,23,2
+Actos,Physician Assistant,18,1
+Actos,Nurse Practitioner,12,1
+Byetta,Family Practice,1069,89
+Byetta,Internal Medicine,758,62
+Byetta,Nurse Practitioner,429,33
+Byetta,Endocrinology,221,17
+Byetta,Physician Assistant,112,9
+Byetta,General Practice,29,2
+Byetta,Geriatric Medicine,13,1
+Byetta,Cardiology,12,1
+Byetta,Nephrology,12,1
+Byetta,Certified Clinical Nurse Specialist,11,1
+Byetta,Osteopathic Manipulative Medicine,11,1
+Byetta,Pulmonary Disease,11,1
+Byetta,Student in an Organized Health Care Education/Training Program,11,1
+Farxiga,Internal Medicine,252281,5727
+Farxiga,Family Practice,233143,6537
+Farxiga,Nurse Practitioner,176475,5213
+Farxiga,Nephrology,97195,1265
+Farxiga,Cardiology,88645,1780
+Farxiga,Endocrinology,76209,1064
+Farxiga,Physician Assistant,54445,1662
+Farxiga,General Practice,22581,487
+Farxiga,Interventional Cardiology,16147,376
+Farxiga,Advanced Heart Failure and Transplant Cardiology,12432,158
+Farxiga,Hospitalist,3932,103
+Farxiga,Clinical Cardiac Electrophysiology,3551,87
+Farxiga,Geriatric Medicine,2935,87
+Farxiga,Emergency Medicine,2809,73
+Farxiga,Pharmacist,1445,45
+Farxiga,Certified Clinical Nurse Specialist,1246,29
+Farxiga,Student in an Organized Health Care Education/Training Program,1126,64
+Farxiga,Pulmonary Disease,1039,30
+Farxiga,Pediatric Medicine,1029,27
+Farxiga,Osteopathic Manipulative Medicine,875,15
+Farxiga,Infectious Disease,540,20
+Farxiga,Neurology,509,10
+Farxiga,General Surgery,450,11
+Farxiga,Specialist,290,8
+Farxiga,Hospice and Palliative Care,287,9
+Farxiga,Preventive Medicine,236,6
+Farxiga,Interventional Radiology,235,1
+Farxiga,Undefined Physician type,225,3
+Farxiga,Obstetrics & Gynecology,195,7
+Farxiga,Nuclear Medicine,192,2
+Farxiga,Allergy/ Immunology,185,8
+Farxiga,Physical Medicine and Rehabilitation,166,8
+Farxiga,Orthopedic Surgery,165,2
+Farxiga,Critical Care (Intensivists),163,7
+Farxiga,Pain Management,149,1
+Farxiga,Psychiatry,147,7
+Farxiga,Hematology-Oncology,138,4
+Farxiga,Legal Medicine,129,2
+Farxiga,Registered Nurse,127,6
+Farxiga,Family Medicine,96,5
+Farxiga,Addiction Medicine,93,2
+Farxiga,Rheumatology,92,4
+Farxiga,Gastroenterology,91,5
+Farxiga,Dermatology,86,2
+Farxiga,Cardiac Surgery,83,2
+Farxiga,Clinic or Group Practice,82,3
+Farxiga,Sleep Medicine,75,3
+Farxiga,Urology,55,2
+Farxiga,Sports Medicine,48,3
+Farxiga,Adult Congenital Heart Disease,42,3
+Farxiga,Program of All-Inclusive Care for the Elderly (PACE) Provider Organization,42,1
+Farxiga,Dentist,35,2
+Farxiga,Peripheral Vascular Disease,27,1
+Farxiga,Anesthesiology,24,2
+Farxiga,Behavior Analyst,18,1
+Farxiga,Plastic and Reconstructive Surgery,18,1
+Farxiga,Specialist/Technologist,17,1
+Farxiga,Thoracic Surgery,14,1
+Farxiga,Interventional Pain Management,13,1
+Farxiga,Naturopath,13,1
+Farxiga,Certified Nurse Midwife,11,1
+Farxiga,Diagnostic Radiology,11,1
+Farxiga,"Psychologist, Clinical",11,1
+Glimepiride,Family Practice,382062,8663
+Glimepiride,Internal Medicine,377273,7091
+Glimepiride,Nurse Practitioner,155991,5085
+Glimepiride,Endocrinology,89377,1000
+Glimepiride,General Practice,50848,714
+Glimepiride,Physician Assistant,48224,1555
+Glimepiride,Cardiology,6665,175
+Glimepiride,Geriatric Medicine,4566,100
+Glimepiride,Emergency Medicine,3698,81
+Glimepiride,Nephrology,3606,125
+Glimepiride,Hospitalist,2183,73
+Glimepiride,Pediatric Medicine,1528,44
+Glimepiride,Pulmonary Disease,1257,34
+Glimepiride,Pharmacist,988,36
+Glimepiride,General Surgery,837,17
+Glimepiride,Certified Clinical Nurse Specialist,617,17
+Glimepiride,Osteopathic Manipulative Medicine,565,16
+Glimepiride,Infectious Disease,475,18
+Glimepiride,Interventional Cardiology,317,5
+Glimepiride,Student in an Organized Health Care Education/Training Program,294,19
+Glimepiride,Addiction Medicine,274,5
+Glimepiride,Hematology-Oncology,268,9
+Glimepiride,Specialist,268,9
+Glimepiride,Legal Medicine,213,3
+Glimepiride,Hospice and Palliative Care,209,9
+Glimepiride,Critical Care (Intensivists),203,7
+Glimepiride,Physical Medicine and Rehabilitation,197,9
+Glimepiride,Sports Medicine,183,5
+Glimepiride,Family Medicine,176,7
+Glimepiride,Registered Nurse,165,7
+Glimepiride,Gastroenterology,157,9
+Glimepiride,Psychiatry,139,6
+Glimepiride,Allergy/ Immunology,138,5
+Glimepiride,Clinic or Group Practice,105,1
+Glimepiride,Rheumatology,95,6
+Glimepiride,Psychiatry & Neurology,89,3
+Glimepiride,Obstetrics & Gynecology,85,4
+Glimepiride,Vascular Surgery,78,1
+Glimepiride,Clinic/Center,76,1
+Glimepiride,Nuclear Medicine,70,2
+Glimepiride,Sleep Medicine,65,1
+Glimepiride,Certified Nurse Midwife,64,1
+Glimepiride,Pain Management,49,1
+Glimepiride,Preventive Medicine,45,2
+Glimepiride,Behavior Analyst,34,1
+Glimepiride,Dermatology,26,1
+Glimepiride,Naturopath,25,2
+Glimepiride,Neurology,25,2
+Glimepiride,Clinical Cardiac Electrophysiology,24,1
+Glimepiride,Plastic and Reconstructive Surgery,24,1
+Glimepiride,"Medical Genetics, Ph.D. Medical Genetics",17,1
+Glimepiride,"Psychologist, Clinical",15,1
+Glimepiride,Chiropractic,14,1
+Glimepiride,Thoracic Surgery,14,1
+Glimepiride,Anesthesiology,13,1
+Glimepiride,General Acute Care Hospital,13,1
+Glimepiride,Pathology,13,1
+Glimepiride,Ophthalmology,12,1
+Glimepiride,Orthopedic Surgery,12,1
+Glimepiride,Interventional Pain Management,11,1
+Glimepiride,Surgery,11,1
+Glipizide,Family Practice,346855,8724
+Glipizide,Internal Medicine,301742,6716
+Glipizide,Nurse Practitioner,157071,5317
+Glipizide,General Practice,47431,708
+Glipizide,Endocrinology,45821,774
+Glipizide,Physician Assistant,45088,1623
+Glipizide,Pharmacist,9596,121
+Glipizide,Geriatric Medicine,7028,136
+Glipizide,Nephrology,5844,200
+Glipizide,Cardiology,4702,128
+Glipizide,Hospitalist,3650,97
+Glipizide,Emergency Medicine,3316,101
+Glipizide,Pediatric Medicine,993,31
+Glipizide,Family Medicine,960,16
+Glipizide,Osteopathic Manipulative Medicine,837,17
+Glipizide,Student in an Organized Health Care Education/Training Program,835,43
+Glipizide,General Surgery,776,25
+Glipizide,Pulmonary Disease,771,34
+Glipizide,Certified Clinical Nurse Specialist,559,18
+Glipizide,Physical Medicine and Rehabilitation,543,23
+Glipizide,Hospice and Palliative Care,535,17
+Glipizide,Infectious Disease,534,18
+Glipizide,Specialist,387,11
+Glipizide,Gastroenterology,345,5
+Glipizide,Registered Nurse,303,9
+Glipizide,Hematology-Oncology,280,6
+Glipizide,Preventive Medicine,265,9
+Glipizide,Sports Medicine,209,5
+Glipizide,Obstetrics & Gynecology,205,9
+Glipizide,Psychiatry,191,10
+Glipizide,"Psychologist, Clinical",184,1
+Glipizide,Allergy/ Immunology,150,3
+Glipizide,Interventional Cardiology,135,9
+Glipizide,Behavior Analyst,116,1
+Glipizide,Vascular Surgery,94,2
+Glipizide,Critical Care (Intensivists),81,3
+Glipizide,Addiction Medicine,80,2
+Glipizide,Legal Medicine,80,2
+Glipizide,Dermatology,66,2
+Glipizide,Plastic and Reconstructive Surgery,66,1
+Glipizide,Rheumatology,66,2
+Glipizide,Neurology,49,3
+Glipizide,"Medical Genetics, Ph.D. Medical Genetics",48,1
+Glipizide,Undefined Physician type,42,1
+Glipizide,Orthopedic Surgery,40,1
+Glipizide,Anesthesiology,39,2
+Glipizide,Sleep Medicine,37,1
+Glipizide,Certified Nurse Midwife,25,2
+Glipizide,Urology,25,1
+Glipizide,Cardiac Surgery,24,1
+Glipizide,Nuclear Medicine,21,1
+Glipizide,Clinic/Center,14,1
+Glipizide,Medical Oncology,14,1
+Glipizide,Advanced Heart Failure and Transplant Cardiology,13,1
+Glipizide,Pain Management,13,1
+Glipizide,Surgery,13,1
+Glipizide,Clinic or Group Practice,12,1
+Glipizide,Psychiatry & Neurology,11,1
+Glipizide Er,Family Practice,313841,9170
+Glipizide Er,Internal Medicine,248924,6831
+Glipizide Er,Nurse Practitioner,135430,4908
+Glipizide Er,Physician Assistant,46342,1711
+Glipizide Er,Endocrinology,44699,937
+Glipizide Er,General Practice,18005,486
+Glipizide Er,Pharmacist,4742,109
+Glipizide Er,Nephrology,4097,171
+Glipizide Er,Geriatric Medicine,3986,119
+Glipizide Er,Cardiology,2853,111
+Glipizide Er,Emergency Medicine,2178,73
+Glipizide Er,Hospitalist,2010,82
+Glipizide Er,Pediatric Medicine,1602,52
+Glipizide Er,Gastroenterology,1489,13
+Glipizide Er,Osteopathic Manipulative Medicine,747,16
+Glipizide Er,Pulmonary Disease,739,33
+Glipizide Er,Certified Clinical Nurse Specialist,581,18
+Glipizide Er,Infectious Disease,489,21
+Glipizide Er,Legal Medicine,403,2
+Glipizide Er,General Surgery,331,17
+Glipizide Er,Student in an Organized Health Care Education/Training Program,319,20
+Glipizide Er,Hospice and Palliative Care,294,11
+Glipizide Er,Family Medicine,211,6
+Glipizide Er,Hematology-Oncology,194,8
+Glipizide Er,Preventive Medicine,179,6
+Glipizide Er,Sleep Medicine,173,3
+Glipizide Er,Rheumatology,151,8
+Glipizide Er,Neurology,127,6
+Glipizide Er,Addiction Medicine,114,3
+Glipizide Er,Physical Medicine and Rehabilitation,106,5
+Glipizide Er,Registered Nurse,105,6
+Glipizide Er,Specialist,100,4
+Glipizide Er,Clinic/Center,78,2
+Glipizide Er,Interventional Cardiology,66,3
+Glipizide Er,Anesthesiology,62,2
+Glipizide Er,Obstetrics & Gynecology,57,3
+Glipizide Er,Undefined Physician type,50,1
+Glipizide Er,Behavior Analyst,49,1
+Glipizide Er,Certified Nurse Midwife,48,2
+Glipizide Er,Sports Medicine,45,2
+Glipizide Er,Allergy/ Immunology,43,3
+Glipizide Er,Critical Care (Intensivists),42,3
+Glipizide Er,"Psychologist, Clinical",39,1
+Glipizide Er,Urology,30,2
+Glipizide Er,Vascular Surgery,27,1
+Glipizide Er,Psychiatry,24,1
+Glipizide Er,Clinic or Group Practice,23,1
+Glipizide Er,Clinical Cardiac Electrophysiology,22,1
+Glipizide Er,Diagnostic Radiology,15,1
+Glipizide Er,Ophthalmology,15,1
+Glipizide Er,Optometry,14,1
+Glipizide Er,Psychiatry & Neurology,13,1
+Glipizide Er,Thoracic Surgery,11,1
+Glyburide,Family Practice,25294,1445
+Glyburide,Internal Medicine,17113,1001
+Glyburide,Nurse Practitioner,10923,686
+Glyburide,Physician Assistant,3178,202
+Glyburide,General Practice,1705,80
+Glyburide,Endocrinology,1450,91
+Glyburide,Emergency Medicine,552,32
+Glyburide,Cardiology,532,27
+Glyburide,Geriatric Medicine,355,21
+Glyburide,Nephrology,336,17
+Glyburide,Pediatric Medicine,242,13
+Glyburide,General Surgery,163,9
+Glyburide,Hospitalist,135,9
+Glyburide,Pulmonary Disease,111,6
+Glyburide,Legal Medicine,67,1
+Glyburide,Infectious Disease,56,3
+Glyburide,Gastroenterology,52,4
+Glyburide,Osteopathic Manipulative Medicine,48,3
+Glyburide,Family Medicine,46,3
+Glyburide,Clinic or Group Practice,36,2
+Glyburide,Rheumatology,36,2
+Glyburide,Anesthesiology,35,1
+Glyburide,Hematology-Oncology,27,2
+Glyburide,Certified Clinical Nurse Specialist,25,2
+Glyburide,Medical Oncology,25,2
+Glyburide,Physical Medicine and Rehabilitation,16,1
+Glyburide,Psychiatry,14,1
+Glyburide,Critical Care (Intensivists),13,1
+Glyburide,Neurology,13,1
+Glyburide,Orthopedic Surgery,13,1
+Glyburide,Sleep Medicine,13,1
+Glyburide,Diagnostic Radiology,12,1
+Glyburide,Otolaryngology,12,1
+Glyburide,Thoracic Surgery,12,1
+Glyburide,Hospice and Palliative Care,11,1
+Glyburide,Orthopaedic Surgery,11,1
+Invokana,Family Practice,44794,2575
+Invokana,Internal Medicine,42351,2217
+Invokana,Endocrinology,21385,862
+Invokana,Nurse Practitioner,19805,1107
+Invokana,Physician Assistant,8176,480
+Invokana,Nephrology,4749,232
+Invokana,General Practice,2540,133
+Invokana,Geriatric Medicine,796,33
+Invokana,Emergency Medicine,677,31
+Invokana,Hospitalist,436,21
+Invokana,Cardiology,409,23
+Invokana,Pediatric Medicine,241,17
+Invokana,Student in an Organized Health Care Education/Training Program,172,12
+Invokana,Family Medicine,160,7
+Invokana,Critical Care (Intensivists),136,1
+Invokana,Osteopathic Manipulative Medicine,133,6
+Invokana,Pulmonary Disease,123,8
+Invokana,Obstetrics & Gynecology,107,5
+Invokana,Certified Clinical Nurse Specialist,96,5
+Invokana,Pharmacist,96,7
+Invokana,Preventive Medicine,65,4
+Invokana,Infectious Disease,64,4
+Invokana,Advanced Heart Failure and Transplant Cardiology,53,2
+Invokana,Specialist,47,3
+Invokana,Diagnostic Radiology,42,2
+Invokana,Rheumatology,35,2
+Invokana,Allergy/ Immunology,27,2
+Invokana,Psychiatry,27,2
+Invokana,Hospice and Palliative Care,26,2
+Invokana,General Surgery,25,2
+Invokana,Hematology-Oncology,24,2
+Invokana,Addiction Medicine,22,1
+Invokana,Interventional Cardiology,22,2
+Invokana,Sleep Medicine,19,1
+Invokana,Psychiatry & Neurology,17,1
+Invokana,Independent Medical Examiner,15,1
+Invokana,Clinical Cardiac Electrophysiology,12,1
+Invokana,Neurological Surgery,12,1
+Invokana,Radiation Oncology,12,1
+Invokana,Registered Nurse,12,1
+Invokana,Gastroenterology,11,1
+Invokana,Plastic and Reconstructive Surgery,11,1
+Januvia,Internal Medicine,314399,7287
+Januvia,Family Practice,289125,8347
+Januvia,Nurse Practitioner,135361,5111
+Januvia,Endocrinology,46116,921
+Januvia,Physician Assistant,40814,1582
+Januvia,General Practice,20865,540
+Januvia,Geriatric Medicine,8267,168
+Januvia,Nephrology,6047,193
+Januvia,Cardiology,5695,180
+Januvia,Hospitalist,4588,116
+Januvia,Emergency Medicine,3457,95
+Januvia,Pulmonary Disease,1712,61
+Januvia,Pediatric Medicine,1261,47
+Januvia,Student in an Organized Health Care Education/Training Program,1124,56
+Januvia,Infectious Disease,1090,43
+Januvia,Osteopathic Manipulative Medicine,1016,16
+Januvia,Hospice and Palliative Care,827,15
+Januvia,General Surgery,710,18
+Januvia,Pharmacist,658,30
+Januvia,Gastroenterology,533,18
+Januvia,Hematology-Oncology,432,7
+Januvia,Physical Medicine and Rehabilitation,413,15
+Januvia,Rheumatology,404,6
+Januvia,Certified Clinical Nurse Specialist,344,13
+Januvia,Obstetrics & Gynecology,322,10
+Januvia,Critical Care (Intensivists),314,6
+Januvia,Interventional Cardiology,299,8
+Januvia,Family Medicine,277,7
+Januvia,Psychiatry,228,13
+Januvia,Registered Nurse,210,9
+Januvia,Allergy/ Immunology,199,6
+Januvia,Legal Medicine,194,2
+Januvia,Preventive Medicine,192,5
+Januvia,Specialist,168,6
+Januvia,Dermatology,136,2
+Januvia,Sleep Medicine,134,2
+Januvia,Neurology,113,5
+Januvia,Sports Medicine,94,4
+Januvia,Addiction Medicine,77,2
+Januvia,Anesthesiology,73,4
+Januvia,Behavior Analyst,64,1
+Januvia,Surgery,58,1
+Januvia,Thoracic Surgery,58,1
+Januvia,Plastic and Reconstructive Surgery,55,2
+Januvia,Medical Oncology,51,3
+Januvia,Urology,46,2
+Januvia,Clinical Cardiac Electrophysiology,38,1
+Januvia,Clinic/Center,31,1
+Januvia,Vascular Surgery,31,2
+Januvia,"Psychologist, Clinical",29,2
+Januvia,Cardiac Surgery,22,2
+Januvia,Undefined Physician type,18,1
+Januvia,Ophthalmology,17,1
+Januvia,Colorectal Surgery (Proctology),13,1
+Januvia,Certified Nurse Midwife,11,1
+Januvia,Clinic or Group Practice,11,1
+Januvia,Pain Management,11,1
+Jardiance,Family Practice,320544,7502
+Jardiance,Internal Medicine,319414,6062
+Jardiance,Nurse Practitioner,193975,5146
+Jardiance,Endocrinology,103070,848
+Jardiance,Cardiology,78690,1351
+Jardiance,Physician Assistant,66193,1795
+Jardiance,Nephrology,22732,474
+Jardiance,General Practice,15607,339
+Jardiance,Interventional Cardiology,14082,272
+Jardiance,Advanced Heart Failure and Transplant Cardiology,8627,103
+Jardiance,Pharmacist,6961,138
+Jardiance,Geriatric Medicine,5464,119
+Jardiance,Hospitalist,5414,158
+Jardiance,Student in an Organized Health Care Education/Training Program,4446,252
+Jardiance,Emergency Medicine,3252,67
+Jardiance,Clinical Cardiac Electrophysiology,2750,69
+Jardiance,Pediatric Medicine,1348,39
+Jardiance,Pulmonary Disease,1162,30
+Jardiance,Infectious Disease,1074,42
+Jardiance,Osteopathic Manipulative Medicine,958,12
+Jardiance,Certified Clinical Nurse Specialist,953,15
+Jardiance,Family Medicine,475,24
+Jardiance,Critical Care (Intensivists),361,6
+Jardiance,Specialist,344,7
+Jardiance,Gastroenterology,333,11
+Jardiance,Hospice and Palliative Care,291,9
+Jardiance,General Surgery,284,10
+Jardiance,Preventive Medicine,277,9
+Jardiance,Physical Medicine and Rehabilitation,269,7
+Jardiance,Registered Nurse,253,7
+Jardiance,Sleep Medicine,232,3
+Jardiance,Psychiatry,182,10
+Jardiance,Neurology,170,4
+Jardiance,Addiction Medicine,162,1
+Jardiance,Dermatology,159,1
+Jardiance,Hematology-Oncology,155,6
+Jardiance,Psychiatry & Neurology,146,5
+Jardiance,Sports Medicine,121,5
+Jardiance,Urology,111,3
+Jardiance,Obstetrics & Gynecology,98,4
+Jardiance,Rheumatology,98,4
+Jardiance,Undefined Physician type,97,2
+Jardiance,Peripheral Vascular Disease,94,2
+Jardiance,Cardiac Surgery,89,2
+Jardiance,Surgery,83,1
+Jardiance,Anesthesiology,39,3
+Jardiance,Legal Medicine,39,1
+Jardiance,Pain Management,39,3
+Jardiance,Allergy/ Immunology,36,2
+Jardiance,Thoracic Surgery,35,2
+Jardiance,Interventional Radiology,34,1
+Jardiance,Ophthalmology,29,2
+Jardiance,Clinic or Group Practice,24,1
+Jardiance,Medical Oncology,20,1
+Jardiance,Orthopedic Surgery,19,1
+Jardiance,Vascular Surgery,15,1
+Jardiance,Adult Congenital Heart Disease,13,1
+Jardiance,Diagnostic Radiology,13,1
+Jardiance,Optometry,11,1
+Jardiance,Orthopaedic Surgery,11,1
+Jardiance,Pathology,11,1
+Jardiance,Podiatry,11,1
+Metformin Hcl,Family Practice,833280,7782
+Metformin Hcl,Internal Medicine,745115,5662
+Metformin Hcl,Nurse Practitioner,409495,6514
+Metformin Hcl,Physician Assistant,134758,2100
+Metformin Hcl,Endocrinology,86568,597
+Metformin Hcl,General Practice,66983,462
+Metformin Hcl,Cardiology,17334,264
+Metformin Hcl,Geriatric Medicine,17170,121
+Metformin Hcl,Hospitalist,10947,161
+Metformin Hcl,Emergency Medicine,9976,98
+Metformin Hcl,Nephrology,7508,126
+Metformin Hcl,Student in an Organized Health Care Education/Training Program,6746,354
+Metformin Hcl,Pharmacist,5118,71
+Metformin Hcl,Pulmonary Disease,3825,53
+Metformin Hcl,Psychiatry,3588,128
+Metformin Hcl,Pediatric Medicine,3574,55
+Metformin Hcl,Infectious Disease,2690,66
+Metformin Hcl,Osteopathic Manipulative Medicine,2459,16
+Metformin Hcl,Family Medicine,1902,37
+Metformin Hcl,Hospice and Palliative Care,1541,12
+Metformin Hcl,Physical Medicine and Rehabilitation,1360,37
+Metformin Hcl,General Surgery,1240,23
+Metformin Hcl,Certified Clinical Nurse Specialist,1021,16
+Metformin Hcl,Gastroenterology,971,17
+Metformin Hcl,Interventional Cardiology,769,29
+Metformin Hcl,Obstetrics & Gynecology,676,20
+Metformin Hcl,Sports Medicine,540,9
+Metformin Hcl,Preventive Medicine,521,10
+Metformin Hcl,Registered Nurse,508,9
+Metformin Hcl,Hematology-Oncology,501,18
+Metformin Hcl,Specialist,481,10
+Metformin Hcl,Rheumatology,461,15
+Metformin Hcl,Psychiatry & Neurology,430,20
+Metformin Hcl,Neurology,329,14
+Metformin Hcl,Sleep Medicine,293,2
+Metformin Hcl,Dermatology,271,2
+Metformin Hcl,Allergy/ Immunology,237,6
+Metformin Hcl,Surgery,218,1
+Metformin Hcl,Critical Care (Intensivists),169,5
+Metformin Hcl,Advanced Heart Failure and Transplant Cardiology,166,4
+Metformin Hcl,Interventional Pain Management,166,2
+Metformin Hcl,Urology,153,3
+Metformin Hcl,Undefined Physician type,147,1
+Metformin Hcl,Pain Management,113,4
+Metformin Hcl,Clinic or Group Practice,104,2
+Metformin Hcl,Addiction Medicine,101,2
+Metformin Hcl,Medical Oncology,87,2
+Metformin Hcl,Neuropsychiatry,81,4
+Metformin Hcl,Ophthalmology,78,3
+Metformin Hcl,Naturopath,76,5
+Metformin Hcl,Clinical Cardiac Electrophysiology,71,3
+Metformin Hcl,Orthopedic Surgery,52,2
+Metformin Hcl,Certified Nurse Midwife,51,2
+Metformin Hcl,Oral Surgery (Dentist only),48,2
+Metformin Hcl,Geriatric Psychiatry,39,3
+Metformin Hcl,Anesthesiology,25,2
+Metformin Hcl,Colorectal Surgery (Proctology),18,1
+Metformin Hcl,Home Health,17,1
+Metformin Hcl,Medical Genetics and Genomics,17,1
+Metformin Hcl,Hematology,16,1
+Metformin Hcl,Chore Provider,14,1
+Metformin Hcl,Legal Medicine,14,1
+Metformin Hcl,Pathology,13,1
+Metformin Hcl,Cardiac Surgery,12,1
+Metformin Hcl,Peripheral Vascular Disease,12,1
+Metformin Hcl,Dentist,11,1
+Metformin Hcl,Otolaryngology,11,1
+Metformin Hcl,Thoracic Surgery,11,1
+Mounjaro,Family Practice,229772,7711
+Mounjaro,Internal Medicine,202873,5906
+Mounjaro,Nurse Practitioner,197913,6014
+Mounjaro,Endocrinology,133873,2215
+Mounjaro,Physician Assistant,54885,1824
+Mounjaro,Cardiology,9224,223
+Mounjaro,General Practice,7108,212
+Mounjaro,Nephrology,3559,81
+Mounjaro,Emergency Medicine,3004,106
+Mounjaro,Pharmacist,2149,83
+Mounjaro,General Surgery,1851,57
+Mounjaro,Obstetrics & Gynecology,1691,68
+Mounjaro,Hospitalist,1530,59
+Mounjaro,Pediatric Medicine,1296,49
+Mounjaro,Certified Clinical Nurse Specialist,1282,28
+Mounjaro,Geriatric Medicine,1061,35
+Mounjaro,Gastroenterology,1056,37
+Mounjaro,Interventional Cardiology,854,30
+Mounjaro,Infectious Disease,675,23
+Mounjaro,Pulmonary Disease,659,26
+Mounjaro,Specialist,635,12
+Mounjaro,Student in an Organized Health Care Education/Training Program,627,40
+Mounjaro,Anesthesiology,484,11
+Mounjaro,Osteopathic Manipulative Medicine,438,14
+Mounjaro,Nuclear Medicine,403,3
+Mounjaro,Rheumatology,304,11
+Mounjaro,Dermatology,301,6
+Mounjaro,Advanced Heart Failure and Transplant Cardiology,287,8
+Mounjaro,Preventive Medicine,236,5
+Mounjaro,Family Medicine,217,5
+Mounjaro,Allergy/ Immunology,201,4
+Mounjaro,Sports Medicine,188,10
+Mounjaro,Neurology,173,9
+Mounjaro,Psychiatry,157,8
+Mounjaro,Clinical Cardiac Electrophysiology,153,5
+Mounjaro,Pain Management,141,6
+Mounjaro,Registered Nurse,99,3
+Mounjaro,Ophthalmology,97,5
+Mounjaro,Physical Medicine and Rehabilitation,97,5
+Mounjaro,Interventional Pain Management,78,4
+Mounjaro,Certified Nurse Midwife,73,4
+Mounjaro,Sleep Medicine,64,3
+Mounjaro,Urology,59,2
+Mounjaro,Psychiatry & Neurology,58,5
+Mounjaro,Naturopath,54,2
+Mounjaro,Undefined Physician type,52,2
+Mounjaro,Diagnostic Radiology,49,3
+Mounjaro,Vascular Surgery,45,1
+Mounjaro,Otolaryngology,44,2
+Mounjaro,Critical Care (Intensivists),35,1
+Mounjaro,Neuropsychiatry,31,1
+Mounjaro,Hematology-Oncology,30,2
+Mounjaro,Radiation Oncology,26,2
+Mounjaro,Thoracic Surgery (Cardiothoracic Vascular Surgery),26,1
+Mounjaro,Dentist,23,1
+Mounjaro,Neurosurgery,23,2
+Mounjaro,Hospice and Palliative Care,19,1
+Mounjaro,Ambulatory Surgical Center,14,1
+Mounjaro,Medical Oncology,14,1
+Mounjaro,Interventional Radiology,12,1
+Mounjaro,Cardiac Surgery,11,1
+Ozempic,Family Practice,342588,8210
+Ozempic,Internal Medicine,307784,6108
+Ozempic,Nurse Practitioner,248883,5943
+Ozempic,Endocrinology,166141,1042
+Ozempic,Physician Assistant,83040,2042
+Ozempic,Cardiology,14770,254
+Ozempic,General Practice,10751,270
+Ozempic,Pharmacist,6984,150
+Ozempic,Nephrology,4942,119
+Ozempic,Emergency Medicine,3859,88
+Ozempic,Hospitalist,3319,87
+Ozempic,Geriatric Medicine,2734,71
+Ozempic,Pediatric Medicine,2469,58
+Ozempic,Student in an Organized Health Care Education/Training Program,2007,125
+Ozempic,General Surgery,1798,42
+Ozempic,Interventional Cardiology,1747,44
+Ozempic,Obstetrics & Gynecology,1270,42
+Ozempic,Osteopathic Manipulative Medicine,1131,19
+Ozempic,Infectious Disease,1053,41
+Ozempic,Certified Clinical Nurse Specialist,837,12
+Ozempic,Pulmonary Disease,778,28
+Ozempic,Preventive Medicine,688,14
+Ozempic,Gastroenterology,601,23
+Ozempic,Hematology-Oncology,484,10
+Ozempic,Advanced Heart Failure and Transplant Cardiology,428,12
+Ozempic,Family Medicine,377,10
+Ozempic,Specialist,267,5
+Ozempic,Rheumatology,251,10
+Ozempic,Neurology,249,8
+Ozempic,Psychiatry & Neurology,223,9
+Ozempic,Anesthesiology,219,7
+Ozempic,Sports Medicine,217,7
+Ozempic,Clinical Cardiac Electrophysiology,214,8
+Ozempic,Legal Medicine,197,4
+Ozempic,Pain Management,196,3
+Ozempic,Psychiatry,175,12
+Ozempic,Hospice and Palliative Care,171,5
+Ozempic,Registered Nurse,170,6
+Ozempic,Physical Medicine and Rehabilitation,159,6
+Ozempic,Dermatology,139,4
+Ozempic,Addiction Medicine,130,2
+Ozempic,Critical Care (Intensivists),91,4
+Ozempic,Interventional Pain Management,89,1
+Ozempic,Allergy/ Immunology,78,4
+Ozempic,Naturopath,63,3
+Ozempic,Sleep Medicine,59,2
+Ozempic,Orthopedic Surgery,54,3
+Ozempic,Certified Nurse Midwife,49,2
+Ozempic,Clinic/Center,47,2
+Ozempic,Neuropsychiatry,32,1
+Ozempic,Chiropractic,28,1
+Ozempic,"Psychologist, Clinical",27,1
+Ozempic,Medical Oncology,26,1
+Ozempic,Undefined Physician type,25,1
+Ozempic,Ophthalmology,23,2
+Ozempic,Pharmacy,23,1
+Ozempic,Otolaryngology,22,1
+Ozempic,Physical Medicine & Rehabilitation,22,1
+Ozempic,Urology,21,1
+Ozempic,Plastic Surgery,20,1
+Ozempic,Thoracic Surgery,17,1
+Ozempic,Nuclear Medicine,16,1
+Ozempic,Program of All-Inclusive Care for the Elderly (PACE) Provider Organization,16,1
+Ozempic,Orthopaedic Surgery,14,1
+Ozempic,Radiation Oncology,14,1
+Ozempic,Diagnostic Radiology,12,1
+Ozempic,Pathology,12,1
+Pioglitazone Hcl,Family Practice,373997,9649
+Pioglitazone Hcl,Internal Medicine,269995,6564
+Pioglitazone Hcl,Nurse Practitioner,126433,4492
+Pioglitazone Hcl,Endocrinology,79997,1163
+Pioglitazone Hcl,Physician Assistant,51645,1719
+Pioglitazone Hcl,General Practice,28067,607
+Pioglitazone Hcl,Cardiology,3342,76
+Pioglitazone Hcl,Emergency Medicine,3041,92
+Pioglitazone Hcl,Pharmacist,2910,115
+Pioglitazone Hcl,Nephrology,2792,82
+Pioglitazone Hcl,Geriatric Medicine,2773,87
+Pioglitazone Hcl,Hospitalist,1791,53
+Pioglitazone Hcl,Gastroenterology,1339,19
+Pioglitazone Hcl,Pediatric Medicine,1276,43
+Pioglitazone Hcl,Osteopathic Manipulative Medicine,1156,30
+Pioglitazone Hcl,Certified Clinical Nurse Specialist,754,18
+Pioglitazone Hcl,Pulmonary Disease,622,23
+Pioglitazone Hcl,Infectious Disease,534,24
+Pioglitazone Hcl,General Surgery,427,14
+Pioglitazone Hcl,Interventional Cardiology,319,5
+Pioglitazone Hcl,Preventive Medicine,287,7
+Pioglitazone Hcl,Student in an Organized Health Care Education/Training Program,237,15
+Pioglitazone Hcl,Family Medicine,187,6
+Pioglitazone Hcl,Hospice and Palliative Care,187,7
+Pioglitazone Hcl,Specialist,178,9
+Pioglitazone Hcl,Legal Medicine,177,2
+Pioglitazone Hcl,Physical Medicine and Rehabilitation,158,7
+Pioglitazone Hcl,Registered Nurse,146,6
+Pioglitazone Hcl,Rheumatology,140,5
+Pioglitazone Hcl,Addiction Medicine,133,6
+Pioglitazone Hcl,Obstetrics & Gynecology,130,4
+Pioglitazone Hcl,Neurology,122,4
+Pioglitazone Hcl,Allergy/ Immunology,119,3
+Pioglitazone Hcl,Hematology-Oncology,111,3
+Pioglitazone Hcl,Psychiatry,86,5
+Pioglitazone Hcl,Critical Care (Intensivists),78,4
+Pioglitazone Hcl,Clinic/Center,70,3
+Pioglitazone Hcl,Sports Medicine,64,3
+Pioglitazone Hcl,Anesthesiology,61,1
+Pioglitazone Hcl,Plastic and Reconstructive Surgery,50,1
+Pioglitazone Hcl,Sleep Medicine,47,2
+Pioglitazone Hcl,Medical Oncology,43,3
+Pioglitazone Hcl,Diagnostic Radiology,42,1
+Pioglitazone Hcl,Urology,39,1
+Pioglitazone Hcl,Clinic or Group Practice,35,2
+Pioglitazone Hcl,Vascular Surgery,30,1
+Pioglitazone Hcl,Behavior Analyst,26,1
+Pioglitazone Hcl,Pain Management,26,2
+Pioglitazone Hcl,Certified Nurse Midwife,17,1
+Pioglitazone Hcl,Dermatology,17,1
+Pioglitazone Hcl,Nuclear Medicine,17,1
+Pioglitazone Hcl,Licensed Practical Nurse,13,1
+Pioglitazone Hcl,Neuropsychiatry,13,1
+Pioglitazone Hcl,Psychiatry & Neurology,13,1
+Pioglitazone Hcl,"Psychologist, Clinical",13,1
+Pioglitazone Hcl,Ophthalmology,12,1
+Pioglitazone Hcl,Naturopath,11,1
+Pioglitazone Hcl,Plastic Surgery,11,1
+Pioglitazone Hcl,Undefined Physician type,11,1
+Trulicity,Family Practice,323966,8487
+Trulicity,Internal Medicine,280261,6265
+Trulicity,Nurse Practitioner,217934,5626
+Trulicity,Endocrinology,162399,1220
+Trulicity,Physician Assistant,74232,1959
+Trulicity,General Practice,12906,326
+Trulicity,Geriatric Medicine,5715,117
+Trulicity,Pharmacist,4966,111
+Trulicity,Hospitalist,4676,111
+Trulicity,Cardiology,4612,103
+Trulicity,Nephrology,4299,90
+Trulicity,Student in an Organized Health Care Education/Training Program,3859,212
+Trulicity,Emergency Medicine,2767,81
+Trulicity,Pediatric Medicine,1547,42
+Trulicity,Certified Clinical Nurse Specialist,1307,14
+Trulicity,Osteopathic Manipulative Medicine,1236,19
+Trulicity,Infectious Disease,798,33
+Trulicity,General Surgery,679,19
+Trulicity,Pulmonary Disease,608,23
+Trulicity,Interventional Cardiology,517,7
+Trulicity,Family Medicine,420,18
+Trulicity,Hospice and Palliative Care,373,8
+Trulicity,Registered Nurse,308,6
+Trulicity,Obstetrics & Gynecology,254,15
+Trulicity,Specialist,251,7
+Trulicity,Physical Medicine and Rehabilitation,230,6
+Trulicity,Rheumatology,217,8
+Trulicity,Preventive Medicine,197,7
+Trulicity,Psychiatry,194,6
+Trulicity,Addiction Medicine,184,1
+Trulicity,Hematology-Oncology,158,6
+Trulicity,Critical Care (Intensivists),150,4
+Trulicity,Psychiatry & Neurology,150,4
+Trulicity,Gastroenterology,133,5
+Trulicity,Nuclear Medicine,120,1
+Trulicity,Sports Medicine,120,4
+Trulicity,Allergy/ Immunology,85,4
+Trulicity,Advanced Heart Failure and Transplant Cardiology,84,4
+Trulicity,Undefined Physician type,54,1
+Trulicity,Orthopedic Surgery,47,1
+Trulicity,Neurology,43,1
+Trulicity,Pharmacy,42,2
+Trulicity,Clinic/Center,37,1
+Trulicity,Medical Oncology,31,1
+Trulicity,Program of All-Inclusive Care for the Elderly (PACE) Provider Organization,29,1
+Trulicity,Dermatology,26,1
+Trulicity,Certified Nurse Midwife,25,1
+Trulicity,Plastic and Reconstructive Surgery,22,1
+Trulicity,Sleep Medicine,22,1
+Trulicity,Interventional Pain Management,18,1
+Trulicity,Clinic or Group Practice,15,1
+Trulicity,General Acute Care Hospital,14,1
+Trulicity,Colorectal Surgery (Proctology),13,1
+Trulicity,Neurosurgery,13,1
+Trulicity,Urology,13,1
+Trulicity,Dentist,12,1
+Trulicity,Legal Medicine,12,1
+Trulicity,Neurological Surgery,11,1
