@@ -7,6 +7,7 @@ End-to-end Anonymized Patient-Level Data (APLD) workflow on real CMS Medicare cl
 - **Tool:** [`app/streamlit_app.py`](app/streamlit_app.py) — re-sliceable explorer (filter by age, state, comorbidity)
 - **Notebook:** [`notebooks/01_switching_analysis.ipynb`](notebooks/01_switching_analysis.ipynb) — full analysis walkthrough
 - **Live demo (Streamlit Cloud):** *deploy URL goes here once published*
+- **Bring your own data:** the Streamlit app accepts custom `patients.csv` + `rx_fills.csv` uploads — see [Bring your own data](#bring-your-own-data) below
 
 ---
 
@@ -87,6 +88,37 @@ A pharma brand team is going to ask the same kind of question monthly — "what 
 
 **On SynPUF as the data source.** CMS synthesized the per-fill NDC assignments to disrupt PHI, which means cross-sectional findings (cohort sizes, comorbidity composition, state variation, class share) hold up but per-patient sequential refill density is deflated. The 2008-era class mix observed in the data — sulfonylurea-dominant, sparse GLP-1 (Byetta only), no SGLT2 — is exactly what the literature documents for the period, which is the validation that the cohort definitions and class taxonomy are working as intended. The Streamlit app and the deck are honest about this; the methodology is the deliverable, exact persistence percentages should be read as illustrative.
 
+## Bring your own data
+
+The Streamlit app has two data sources, switchable in the sidebar:
+
+1. **Default — CMS DE-SynPUF (2008–2010)** — the pre-built parquet dataset that produces the headline numbers above.
+2. **Upload your own CSVs** — drop in two CSVs and the same cohort logic, switching definitions, persistence calculation, and discordance segmentation re-run in memory. All three tabs re-render. Round-trip tested: re-uploading the default data produces identical headline metrics.
+
+**Schema (case-insensitive column names):**
+
+| `patients.csv` | type | required | notes |
+|---|---|---|---|
+| `patient_id` | str | ✓ | |
+| `has_diabetes` | 0/1 | ✓ | filter for inclusion in T2D analysis |
+| `has_cvd` | 0/1 | ✓ | for discordance segmentation |
+| `has_ckd` | 0/1 | ✓ | for discordance segmentation |
+| `age` or `age_band` | int / `<65 \| 65-74 \| 75-84 \| 85+` | optional | |
+| `sex` | `M \| F \| U` | optional | |
+| `state` | USPS abbrev. | optional | |
+
+| `rx_fills.csv` | type | required | notes |
+|---|---|---|---|
+| `patient_id` | str | ✓ | |
+| `fill_date` | YYYY-MM-DD or YYYYMMDD | ✓ | |
+| `days_supply` | int | ✓ | clipped to [1, 180] |
+| `drug_class` | str | one-of | canonical class name |
+| `ndc` or `ndc9` | str | one-of | mapped via FDA NDC Directory crosswalk |
+
+Either `drug_class` or an NDC column is required (not both). Canonical drug classes: `DPP4`, `SULFONYLUREA`, `METFORMIN`, `TZD`, `INSULIN`, `GLP1`, `MEGLITINIDE`, `AGI`, `SGLT2`, `AMYLIN`.
+
+Templates are downloadable from inside the app (sidebar → "Upload schema & templates"). The full upload pipeline lives in [`src/cohort_builder.py`](src/cohort_builder.py); everything else is unchanged.
+
 ## Repo layout
 
 ```
@@ -110,6 +142,7 @@ apld-switching-analysis/
 │   ├── build_ndc_crosswalk.py       # FDA NDC Directory → T2D drug-class crosswalk
 │   ├── data_pipeline.py             # SynPUF → patient-month panel + episodes
 │   ├── analysis.py                  # filter primitives + headline metric functions (used by app & deck)
+│   ├── cohort_builder.py            # in-memory cohort builder for the "bring your own CSV" path
 │   ├── fetch_partd.py               # CMS Part D Prescribers public API pull
 │   └── build_deck.py                # python-pptx → client_summary.pptx
 ├── app/

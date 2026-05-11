@@ -27,6 +27,10 @@ from analysis import (  # noqa: E402
     discordance_by_segment, class_share_by_comorbidity,
     insight_for_class_share, insight_for_persistence, insight_for_discordance,
 )
+from cohort_builder import (  # noqa: E402
+    build_from_uploads, patients_template_csv, rx_template_csv,
+    UploadValidationError,
+)
 
 
 # ----- Page config & data load ------------------------------------------------
@@ -39,11 +43,86 @@ st.set_page_config(
 
 
 @st.cache_data(show_spinner="Loading processed analytical dataset…")
-def _load():
+def _load_default():
     return load_all()
 
 
-data = _load()
+@st.cache_data(show_spinner="Building analytical dataset from your upload…",
+               hash_funcs={"_io.BytesIO": lambda b: b.getvalue()})
+def _load_uploaded(patients_bytes: bytes, rx_bytes: bytes):
+    import io
+    pdf = pd.read_csv(io.BytesIO(patients_bytes), dtype=str)
+    rdf = pd.read_csv(io.BytesIO(rx_bytes), dtype=str)
+    return build_from_uploads(pdf, rdf)
+
+
+# ----- Sidebar: source selector + upload -------------------------------------
+
+st.sidebar.title("Data source")
+source = st.sidebar.radio(
+    "Analyze",
+    ["Default — CMS DE-SynPUF (2008–2010)", "Upload your own CSVs"],
+    index=0,
+)
+
+data = None
+upload_error: str | None = None
+
+if source.startswith("Default"):
+    data = _load_default()
+else:
+    with st.sidebar.expander("Upload schema & templates", expanded=False):
+        st.markdown(
+            "**Two CSVs required.** Column names are case-insensitive.\n\n"
+            "**`patients.csv`** — one row per patient. Required columns: "
+            "`patient_id`, `has_diabetes` (0/1), `has_cvd` (0/1), "
+            "`has_ckd` (0/1). Optional: `age` or `age_band`, `sex`, `state`.\n\n"
+            "**`rx_fills.csv`** — one row per fill. Required: `patient_id`, "
+            "`fill_date` (YYYY-MM-DD or YYYYMMDD), `days_supply`, plus "
+            "either `drug_class` (canonical class name) **or** `ndc` / "
+            "`ndc9` (mapped via FDA crosswalk).\n\n"
+            "Canonical drug classes: `DPP4`, `SULFONYLUREA`, `METFORMIN`, "
+            "`TZD`, `INSULIN`, `GLP1`, `MEGLITINIDE`, `AGI`, `SGLT2`, `AMYLIN`."
+        )
+        st.download_button(
+            "⬇ patients.csv template",
+            patients_template_csv(),
+            file_name="patients_template.csv", mime="text/csv",
+        )
+        st.download_button(
+            "⬇ rx_fills.csv template",
+            rx_template_csv(),
+            file_name="rx_fills_template.csv", mime="text/csv",
+        )
+
+    pat_file = st.sidebar.file_uploader("patients.csv", type=["csv"],
+                                       key="upload_patients")
+    rx_file = st.sidebar.file_uploader("rx_fills.csv", type=["csv"],
+                                      key="upload_rx")
+    if pat_file is not None and rx_file is not None:
+        try:
+            data = _load_uploaded(pat_file.getvalue(), rx_file.getvalue())
+            st.sidebar.success(
+                f"✓ Loaded {len(data['patients']):,} patients, "
+                f"{len(data['rx']):,} Rx fills."
+            )
+        except UploadValidationError as e:
+            upload_error = str(e)
+        except Exception as e:
+            upload_error = f"{type(e).__name__}: {e}"
+    else:
+        st.info(
+            "👈 Upload **both** `patients.csv` and `rx_fills.csv` in the sidebar "
+            "to run the analysis on your own data. Templates and the schema are "
+            "in the **Upload schema & templates** expander."
+        )
+        st.stop()
+
+if upload_error:
+    st.error(f"Upload failed: {upload_error}")
+    st.stop()
+
+assert data is not None
 patients = data["patients"]
 episodes = data["episodes"]
 persistence = data["persistence"]
