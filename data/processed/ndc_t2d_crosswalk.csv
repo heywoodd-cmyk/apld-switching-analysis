@@ -1,0 +1,1415 @@
+ndc9,drug_class,ingredient,brand,generic,route,dosage_form
+000020152,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000020213,INSULIN,insulin human,Humulin,Insulin human,PARENTERAL,"INJECTION, SOLUTION"
+000020243,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021152,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021214,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021243,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021340,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021423,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021433,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021434,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021457,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021460,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021471,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021484,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021495,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000021506,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022002,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022214,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022236,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022340,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022423,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022457,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022460,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022471,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022484,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022495,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000022506,GLP1,tirzepatide,ZEPBOUND,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023002,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023182,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023411,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023422,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023433,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023444,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023455,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023466,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023511,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023522,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023533,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023544,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023555,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000023566,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024052,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024103,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024210,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024304,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024523,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000024612,GLP1,tirzepatide,Mounjaro,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026052,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026103,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026210,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026304,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026523,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000026612,GLP1,tirzepatide,Zepbound,tirzepatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027510,INSULIN,insulin lispro,Humalog,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027511,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000027516,INSULIN,insulin lispro,Humalog,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027712,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027714,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027715,INSULIN,insulin glargine,BASAGLAR,Insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027726,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027728,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027737,INSULIN,insulin lispro,Insulin Lispro,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000027752,INSULIN,insulin lispro,Insulin Lispro,Insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028207,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028213,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028214,INSULIN,insulin glargine,BASAGLAR,Insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028215,INSULIN,insulin human,Humulin,Insulin human,PARENTERAL,"INJECTION, SOLUTION"
+000028222,INSULIN,insulin lispro,Insulin Lispro,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028228,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028233,INSULIN,insulin lispro,Insulin Lispro Protamine and Insulin Lispro Injectable Suspension,Insulin lispro,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028235,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028315,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028351,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028501,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028715,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028797,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028798,INSULIN,insulin lispro,Humalog,Insulin lispro,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028799,INSULIN,insulin lispro,Humalog,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028803,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028805,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+000028824,INSULIN,insulin human,Humulin,Insulin human,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000028980,INSULIN,insulin glargine,Rezvoglar,Insulin glargine-aglr,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000060078,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+000060080,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+000060081,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+000060112,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+000060221,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+000060277,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+000060575,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,SITAGLIPTIN and METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+000060577,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,SITAGLIPTIN and METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+000065363,SGLT2,ertugliflozin pidolate,STEGLATRO,ertugliflozin,ORAL,"TABLET, FILM COATED"
+000065364,SGLT2,ertugliflozin pidolate,STEGLATRO,ertugliflozin,ORAL,"TABLET, FILM COATED"
+000065367,DPP4,ertugliflozin pidolate; sitagliptin phosphate,STEGLUJAN,ertugliflozin and sitagliptin,ORAL,"TABLET, FILM COATED"
+000065368,DPP4,ertugliflozin pidolate; sitagliptin phosphate,STEGLUJAN,ertugliflozin and sitagliptin,ORAL,"TABLET, FILM COATED"
+000065369,SGLT2,ertugliflozin pidolate; metformin hydrochloride,SEGLUROMET,ertugliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+000065370,SGLT2,ertugliflozin pidolate; metformin hydrochloride,SEGLUROMET,ertugliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+000065373,SGLT2,ertugliflozin pidolate; metformin hydrochloride,SEGLUROMET,ertugliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+000065374,SGLT2,ertugliflozin pidolate; metformin hydrochloride,SEGLUROMET,ertugliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+000245761,GLP1,insulin glargine; lixisenatide,Soliqua 100/33,insulin glargine and lixisenatide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245869,INSULIN,insulin glargine,TOUJEO,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245871,INSULIN,insulin glargine,TOUJEO Max,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245924,INSULIN,insulin lispro,ADMELOG,insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245925,INSULIN,insulin lispro,ADMELOG,insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245926,INSULIN,insulin lispro,ADMELOG,insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245927,INSULIN,insulin aspart,MERILOG,insulin aspart-szjj,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000245928,INSULIN,insulin aspart,MERILOG,insulin aspart-szjj,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000490174,SULFONYLUREA,glipizide,Glucotrol,glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+000490178,SULFONYLUREA,glipizide,Glucotrol,glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+000540140,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+000540141,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+000540142,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+000882219,INSULIN,insulin glargine,Lantus Solostar,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000882220,INSULIN,insulin glargine,Lantus,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000882500,INSULIN,insulin glulisine,Apidra,insulin glulisine,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+000882502,INSULIN,insulin glulisine,Apidra SoloStar,insulin glulisine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+000937271,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+000937272,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+000937273,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+000937455,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+000937456,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+000937457,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+000938034,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000938035,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000938036,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000938342,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000938343,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000938344,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+000939364,SULFONYLUREA,glyburide,Glyburide,glyburide,ORAL,TABLET
+000939433,SULFONYLUREA,glyburide,Glyburide,glyburide,ORAL,TABLET
+000939477,SULFONYLUREA,glyburide,Glyburide,glyburide,ORAL,TABLET
+001439144,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+001691704,GLP1,semaglutide,OZEMPIC,oral semaglutide,ORAL,TABLET
+001691709,GLP1,semaglutide,OZEMPIC,oral semaglutide,ORAL,TABLET
+001691715,GLP1,semaglutide,OZEMPIC,oral semaglutide,ORAL,TABLET
+001691833,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001691834,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001691837,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001692100,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692101,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692200,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001692201,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001692550,INSULIN,insulin degludec,Tresiba,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692660,INSULIN,insulin degludec,Tresiba,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692662,INSULIN,insulin degludec,Tresiba,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692800,GLP1,liraglutide,Saxenda,liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001692911,GLP1,insulin degludec; liraglutide,Xultophy 100/3.6,insulin degludec and liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693003,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693004,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001693007,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001693105,INSULIN,insulin icodec,Awiqli,Insulin icodec-abae,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693121,INSULIN,insulin icodec,Awiqli,Insulin icodec-abae,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693170,INSULIN,insulin icodec,Awiqli,Insulin icodec-abae,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693201,INSULIN,insulin aspart,Fiasp,insulin aspart injection,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693204,INSULIN,insulin aspart,Fiasp,insulin aspart injection,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693205,INSULIN,insulin aspart,Fiasp,insulin aspart injection,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693206,INSULIN,insulin aspart,Fiasp,insulin aspart,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693303,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693685,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001693687,INSULIN,insulin detemir,Levemir,insulin detemir,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001693696,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+001694060,GLP1,liraglutide,Victoza,liraglutide,SUBCUTANEOUS,INJECTION
+001694130,GLP1,semaglutide,Ozempic,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694181,GLP1,semaglutide,Ozempic,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694303,GLP1,semaglutide,RYBELSUS,oral semaglutide,ORAL,TABLET
+001694307,GLP1,semaglutide,RYBELSUS,oral semaglutide,ORAL,TABLET
+001694314,GLP1,semaglutide,RYBELSUS,oral semaglutide,ORAL,TABLET
+001694404,GLP1,semaglutide,WEGOVY,semaglutide,ORAL,TABLET
+001694409,GLP1,semaglutide,WEGOVY,semaglutide,ORAL,TABLET
+001694415,GLP1,semaglutide,WEGOVY,semaglutide,ORAL,TABLET
+001694425,GLP1,semaglutide,WEGOVY,semaglutide,ORAL,TABLET
+001694501,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694505,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694517,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694524,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694525,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694572,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001694772,GLP1,semaglutide,Ozempic,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001696338,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+001696339,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+001696432,INSULIN,insulin detemir,Levemir,insulin detemir,SUBCUTANEOUS,"INJECTION, SOLUTION"
+001697501,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+003106205,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+003106210,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+003106225,SGLT2,dapagliflozin propanediol; metformin hydrochloride,XIGDUO,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003106250,SGLT2,dapagliflozin propanediol; metformin hydrochloride,XIGDUO,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003106260,SGLT2,dapagliflozin propanediol; metformin hydrochloride,XIGDUO,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003106270,SGLT2,dapagliflozin propanediol; metformin hydrochloride,XIGDUO,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003106280,SGLT2,dapagliflozin propanediol; metformin hydrochloride,XIGDUO,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003106512,GLP1,exenatide,Byetta,exenatide,SUBCUTANEOUS,INJECTION
+003106524,GLP1,exenatide,Byetta,exenatide,SUBCUTANEOUS,INJECTION
+003106615,AMYLIN,pramlintide acetate,SymlinPen,pramlintide acetate,SUBCUTANEOUS,INJECTION
+003106627,AMYLIN,pramlintide acetate,SymlinPen,pramlintide acetate,SUBCUTANEOUS,INJECTION
+003380126,INSULIN,insulin human,MYXREDLIN,insulin human,INTRAVENOUS,"INJECTION, SOLUTION"
+003784705,DPP4,saxagliptin hydrochloride dihydrate,Saxagliptin,saxagliptin,ORAL,"TABLET, FILM COATED"
+003784706,DPP4,saxagliptin hydrochloride dihydrate,Saxagliptin,saxagliptin,ORAL,"TABLET, FILM COATED"
+003786001,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003786002,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003787185,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+003787186,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+003787187,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+003788175,DPP4,metformin hydrochloride; saxagliptin hydrochloride dihydrate,Saxagliptin and Metformin,saxagliptin and metformin,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003788176,DPP4,metformin hydrochloride; saxagliptin hydrochloride dihydrate,Saxagliptin and Metformin,saxagliptin and metformin,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+003788177,DPP4,metformin hydrochloride; saxagliptin hydrochloride dihydrate,Saxagliptin and Metformin,saxagliptin and metformin,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+004803527,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+004803528,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+004803667,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+004807250,GLP1,liraglutide,Liraglutide,Liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+005910460,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+005910461,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+005970140,DPP4,linagliptin,Tradjenta,linagliptin,ORAL,"TABLET, FILM COATED"
+005970146,DPP4,linagliptin; metformin hydrochloride,Jentadueto,linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+005970147,DPP4,linagliptin; metformin hydrochloride,Jentadueto,linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+005970148,DPP4,linagliptin; metformin hydrochloride,Jentadueto,linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+005970152,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+005970153,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+005970159,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,empagliflozin and metformin hydrochloride,ORAL,TABLET
+005970164,DPP4,empagliflozin; linagliptin,Glyxambi,empagliflozin and linagliptin,ORAL,"TABLET, FILM COATED"
+005970168,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,empagliflozin and metformin hydrochloride,ORAL,TABLET
+005970175,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,empagliflozin and metformin hydrochloride,ORAL,TABLET
+005970180,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,empagliflozin and metformin hydrochloride,ORAL,TABLET
+005970182,DPP4,empagliflozin; linagliptin,Glyxambi,empagliflozin and linagliptin,ORAL,"TABLET, FILM COATED"
+005970270,DPP4,linagliptin; metformin hydrochloride,Jentadueto XR,linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+005970275,DPP4,linagliptin; metformin hydrochloride,Jentadueto XR,linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+005970280,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,"empagliflozin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970290,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,"empagliflozin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970295,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,"empagliflozin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970300,SGLT2,empagliflozin; metformin hydrochloride,Synjardy,"empagliflozin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970380,DPP4,empagliflozin; linagliptin; metformin hydrochloride,Trijardy XR,"empagliflozin, linagliptin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970385,DPP4,empagliflozin; linagliptin; metformin hydrochloride,Trijardy XR,"empagliflozin, linagliptin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970390,DPP4,empagliflozin; linagliptin; metformin hydrochloride,Trijardy XR,"empagliflozin, linagliptin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+005970395,DPP4,empagliflozin; linagliptin; metformin hydrochloride,Trijardy XR,"empagliflozin, linagliptin, metformin hydrochloride",ORAL,"TABLET, EXTENDED RELEASE"
+006158015,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+006158289,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+006158332,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+006158333,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+006158334,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+006158407,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+006158408,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+006158577,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+006158578,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+006158629,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+007815766,DPP4,sitagliptin phosphate,Sitagliptin Phosphate,Sitagliptin Phosphate,ORAL,"TABLET, FILM COATED"
+007815768,DPP4,sitagliptin phosphate,Sitagliptin Phosphate,Sitagliptin Phosphate,ORAL,"TABLET, EXTENDED RELEASE"
+007815770,DPP4,sitagliptin phosphate,Sitagliptin Phosphate,Sitagliptin Phosphate,ORAL,"TABLET, FILM COATED"
+007815801,DPP4,metformin hydrochloride; sitagliptin phosphate,Sitagliptin and Metformin Hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+007815802,DPP4,metformin hydrochloride; sitagliptin phosphate,Sitagliptin and Metformin Hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+007815985,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+007815990,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+009046637,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+009047090,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+009047096,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+009047162,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+009047163,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+009047164,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+009552900,INSULIN,insulin glargine,Insulin glargine U-300 Max,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+009553900,INSULIN,insulin glargine,Insulin glargine U-300,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+101350823,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+101350824,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+106310206,METFORMIN,metformin hydrochloride,Riomet,Metformin Hydrochloride,ORAL,SOLUTION
+106310238,METFORMIN,metformin hydrochloride,Riomet,Metformin Hydrochloride,ORAL,SOLUTION
+117880037,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+117880038,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+136680280,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone HCL and Metformin HCL,Pioglitazone HCL and Metformin HCL,ORAL,TABLET
+136680281,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone HCL and Metformin HCL,Pioglitazone HCL and Metformin HCL,ORAL,TABLET
+144033400,GLP1,liraglutide,Liraglutide,Liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+165710758,MEGLITINIDE,nateglinide,NATEGLINIDE,NATEGLINIDE,ORAL,TABLET
+165710759,MEGLITINIDE,nateglinide,NATEGLINIDE,NATEGLINIDE,ORAL,TABLET
+165710773,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+165710774,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+165710775,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+167140645,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+167140646,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+167140647,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+167140894,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+167140895,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+167140896,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+167290001,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+167290002,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+167290003,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+172240311,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Extended-Release 500mg,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+231550056,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+231550057,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+231550058,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+231550115,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin HCl,Glipizide and Metformin HCl,ORAL,"TABLET, FILM COATED"
+231550116,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin HCl,Glipizide and Metformin HCl,ORAL,"TABLET, FILM COATED"
+231550117,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin HCl,Glipizide and Metformin HCl,ORAL,"TABLET, FILM COATED"
+231550147,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+231550148,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+231550149,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+231550233,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+231550234,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+231550235,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+231550841,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+231550842,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+231550843,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+243380017,DPP4,sitagliptin,BRYNOVIN,Sitagliptin Hydrochloride Oral,ORAL,SOLUTION
+246580790,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+246580791,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+246580792,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+250000101,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+250000102,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+250000131,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+250000132,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+250000134,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+272410151,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+272410152,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+272410188,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+272410189,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+272410240,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+272410241,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+293000389,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+293000399,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+317220042,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,SOLUTION
+333420054,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+333420055,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+333420056,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+333420141,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+333420142,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+333420143,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+333420176,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone and metformin hydrochloride,Pioglitazone and metformin hydrochloride,ORAL,TABLET
+333420177,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone and metformin hydrochloride,Pioglitazone and metformin hydrochloride,ORAL,TABLET
+333420239,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420240,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420248,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+333420249,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+333420250,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+333420378,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420406,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420407,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420408,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420409,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+333420585,SGLT2,dapagliflozin,dapagliflozin,dapagliflozin,ORAL,TABLET
+333420586,SGLT2,dapagliflozin,dapagliflozin,dapagliflozin,ORAL,TABLET
+422910305,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+422910306,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+422910497,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+422910498,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+422910824,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+422910825,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+422910920,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+422910921,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+422910959,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+422910960,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+422910961,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+423850947,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+423850948,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+423850949,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+423850977,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+423850978,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+425710100,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710101,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710102,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710103,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710104,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710105,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+425710333,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+425710334,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+425710360,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Oral Solution,Metformin Hydrochloride,ORAL,SOLUTION
+427080009,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+427080018,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+428060313,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+428060314,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+428060315,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+428060405,METFORMIN,metformin hydrochloride,metformin hydrochloride,metformin hydrochloride tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+428060406,METFORMIN,metformin hydrochloride,metformin hydrochloride,metformin hydrochloride tablet,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+428060632,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+428060633,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+430630121,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630122,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630527,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+430630544,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+430630587,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630630,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630697,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630698,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630699,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+430630861,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+430630902,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+430630946,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+433530207,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+433530982,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+433530987,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+434060686,INSULIN,"epinephrine; goldenseal; insulin pork; lycoperdon utriforme fruiting body; lycosa tarantula; pancrelipase; phosphoric acid; phosphorus; solanum lycopersicum whole; sus scrofa pituitary gland, posterior; syzygium cumini seed; turpentine oil; uranyl nitrate hexahydrate",Panacode,"Syzygium, Hydrastis, Adrenalinum, Pancreatinum, Pituitarum Posterium, Bovista, Insulin, Lycopersicum, Phosphoricum Ac, Phosphorus, Tarentula Hispana, Terebinthina, Uranium Nitricum",ORAL,LIQUID
+434060696,INSULIN,"adenosine triphosphate; anacardium occidentale fruit; anemone pulsatilla; anhydrous citric acid; arsenic trioxide; aspartic acid; barium carbonate; clematis recta flowering top; corticotropin; datura stramonium; epinephrine; glutamic acid; herring sperm dna; insulin pork; lycopodium clavatum spore; mucuna pruriens seed; niacinamide; oyster shell calcium carbonate, crude; saccharomyces cerevisiae rna; serotonin; sulfur; sus scrofa parathyroid gland; sus scrofa pituitary gland; thiamine hydrochloride; thyroid, unspecified; ubidecarenone",FCS HP,"Epinephrine,GlutamicAcid,MucunaPruriensSeed,Niacinamide,Serotonin,Ubidecarenone,Corticotropin,AdenosineTriphosphate,InsulinPork,SusScrofaParathyroidGland,SusScrofaPituitaryGland,ThiamineHydrochloride,Thyroid,AnhydrousCitricAcid,HerringSpermDNA,SaccharomycesCerevisiaeRNA,AnacardiumOccidentaleFruit,ArsenicTrioxide,AsparticAcid,BariumCarbonate,OysterShellCalciumCarbonateCrude,ClematisRectaFloweringTop,LycopodiumClavatumSpore,AnemonePulsatilla,DaturaStramonium,Sulfur",ORAL,LIQUID
+434060697,INSULIN,"adenosine triphosphate; anacardium occidentale fruit; anemone pulsatilla; anhydrous citric acid; arsenic trioxide; aspartic acid; barium carbonate; clematis recta flowering top; corticotropin; datura stramonium; epinephrine; glutamic acid; herring sperm dna; insulin pork; lycopodium clavatum spore; mucuna pruriens seed; niacinamide; oyster shell calcium carbonate, crude; saccharomyces cerevisiae rna; serotonin; sulfur; sus scrofa parathyroid gland; sus scrofa pituitary gland; thiamine hydrochloride; thyroid, unspecified; ubidecarenone",FCS CP,"Corticotropin,GlutamicAcid,MucunaPuriensSeed,Serotonin,Epinephrine,Niacinamide,Ubidecarenone,AdenosineTriphosphate,InsulinPork,SusScrofaParathyroidGland,SusScrofaPituitaryGland,ThiamineHydrochloride,Thyroid,Unspecified,AnhydrousCitricAcid,HerringSpermDNA,SaccharomycesCerevisiaeRNA,AnacardiumOccidentaleFruit,ArsenicTrioxide,AsparticAcid,BariumCarbonate,OysterShellCalciumCarbonate,Crude,ClematisRectaFloweringTop,LycopodiumClavatumSpore,AnemonePulsatilla,DaturaStramonium,Sulfur",ORAL,LIQUID
+435470394,SULFONYLUREA,glimepiride,Glimepiride,glimepiride,ORAL,TABLET
+435470395,SULFONYLUREA,glimepiride,Glimepiride,glimepiride,ORAL,TABLET
+435470396,SULFONYLUREA,glimepiride,Glimepiride,glimepiride,ORAL,TABLET
+435470426,TZD,pioglitazone,PIOGLITAZONE,Pioglitazone,ORAL,TABLET
+435470427,TZD,pioglitazone,PIOGLITAZONE,Pioglitazone,ORAL,TABLET
+435470428,TZD,pioglitazone,PIOGLITAZONE,Pioglitazone,ORAL,TABLET
+435470503,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+435470504,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+435980618,DPP4,metformin hydrochloride; saxagliptin,Saxagliptin and Metformin Hydrochloride,Saxagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+435980619,DPP4,metformin hydrochloride; saxagliptin,Saxagliptin and Metformin Hydrochloride,Saxagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+435980620,DPP4,metformin hydrochloride; saxagliptin,Saxagliptin and Metformin Hydrochloride,Saxagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+437421504,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; cynanchum vincetoxicum root; echinacea angustifolia; gamboge; gelsemium sempervirens root; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach",HA2CG Evolution,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Cerebrum Suis, Hepar Suis, Kidney (Suis), Methylcobalamin, Pancreas Suis, Stomach (Suis), AACG-A, AACG-B, Calcarea Carbonica, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, Gambogia, 7-Oxo-Dehydroepiandrosterone 3-Acetate, Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+437421531,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; cynanchum vincetoxicum root; echinacea angustifolia whole; gamboge; graphite; insulin pork; lactic acid, l-; methylcobalamin; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa hypothalamus; sus scrofa pancreas",Professional Weight Support,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus Suis, Hepar Suis, Kidney (Suis), Methylcobalamin, Gambogia, Graphites, Nux Vomica, Phytolacca Decandra, 7-Oxo-Dehydroepiandrosterone 3-Acetate, Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Pancreas Suis, Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+437421566,INSULIN,"acetaldehyde; adenosine triphosphate disodium; alloxan; anhydrous citric acid; ascorbic acid; barium oxalate; berberis vulgaris root bark; fumaric acid; gymnema sylvestre leaf; human breast tumor cell; insulin human; insulin pork; lactic acid, l-; lycopodium clavatum spore; momordica balsamina immature fruit; nadide; pantothenic acid; phlorizin; phosphoric acid; phosphorus; pork liver; prasterone; pyridoxine hydrochloride; riboflavin; salmonella enterica subsp. enterica serovar enteritidis; sus scrofa pancreas; syzygium cumini seed; thiamine hydrochloride; thioctic acid; trigonella foenum-graecum whole",Glucoreg,"Ascorbicum Acidum, Pyridoxinum Hydrochloricum, Riboflavinum, Sarcolacticum Acidum, Thiaminum Hydrochloricum, DHEA (Dehydroepiandrosterone), Phloridzinum, Adenosinum Triphosphoricum Dinatrum, alpha-Lipoicum Acidum, Citricum Acidum, Fumaricum Acidum, Nadidum, Pantothenic Acid, Acetaldehyde, Insulinum (Suis), Insulinum (Human), Hepar Suis, Pancreas Suis, Phloridzinum, Baryta Oxalica, Alloxanum, Berberis Vulgaris, Carcinosin, Lycopodium Clavatum, Momordica Balsamina, Phosphoricum Acidum, Phosphorus,",ORAL,LIQUID
+437422048,INSULIN,"7-keto-dehydroepiandrosterone; adenosine triphosphate disodium; echinacea, unspecified; gamboge; graphite; insulin human; lactic acid, l-; methylcobalamin; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa hypothalamus; sus scrofa pancreas; vincetoxicum hirundinaria root",Professional Weight Support,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Hepar Suis, Kidney (Suis), Methylcobalamin, Gambogia, Graphites, Nux Vomica, Phytolacca Decandra, 7-Oxo-Dehydroepiandrosterone 3B-Acetate, Adenosinum Triphosphoricum Dinatrum, Insulinum (human), Pancreas Suis, Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,TABLET
+437422064,INSULIN,"acetaldehyde; adenosine triphosphate disodium; alloxan; anhydrous citric acid; ascorbic acid; barium oxalosuccinate; berberis vulgaris root bark; fumaric acid; gymnema sylvestre leaf; human breast tumor cell; insulin human; insulin pork; lactic acid, l-; lycopodium clavatum spore; momordica balsamina immature fruit; nadide; pantothenic acid; phlorizin; phosphoric acid; phosphorus; pork liver; prasterone; pyridoxine hydrochloride; riboflavin; salmonella enterica subsp. enterica serovar enteritidis; sus scrofa pancreas; syzygium cumini seed; thiamine hydrochloride; thioctic acid; trigonella foenum-graecum whole",Glucoreg,"Ascorbicum Acidum, Pyridoxinum Hydrochloricum, Riboflavinum, Sarcolacticum Acidum, Thiaminum Hydrochloricum, DHEA (Dehydroepiandrosterone), Adenosinum Triphosphoricum Dinatrum, Alpha-Lipoicum Acidum, Citricum Acidum, Fumaricum Acidum, Nadidum, Pantothenic Acid, Acetaldehyde, Insulinum (Suis), Insulinum (Human), Hepar Suis, Pancreas Suis, Phloridzinum, Alloxanum, Berberis Vulgaris, Carcinosin, Lycopodium Clavatum, Momordica Balsamina, Phosphoricum Acidum, Phosphorus, Syzygium Jambolanum,",ORAL,LIQUID
+437422085,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; echinacea angustifolia whole; gamboge; gelsemium sempervirens root; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach; vincetoxicum hirundinaria root",HA2CG Evolution,"7-Oxo-Dehydroepiandrosterone 3-Acetate, AACG-A, AACG-B, Adenosinum Triphosphoricum Dinatrum, Asclepias Vincetoxicum, Calcarea Carbonica, Cerebrum Suis, Echinacea (Angustifolia), Gambogia, Gelsemium Sempervirens, Graphites, Hepar Suis, Hypothalamus (Suis), Insulinum (Suis), Kidney (Suis), Methylcobalamin, Nux Vomica, Pancreas Suis, Phytolacca Decandra, Proteus (Vulgaris), Sarcolacticum Acidum, Stomach (Suis)",ORAL,LIQUID
+449110556,INSULIN,"acetic acid; arsenic trioxide; aspirin; benzoic acid; benzyl alcohol; boric acid; chlorine; corticotropin; cortisone acetate; estrone; eugenol; glycerin; insulin human; isopropyl palmitate; kerosene; lactic acid, dl-; lead; lithium carbonate; nitric acid; nitroglycerin; petrolatum; phenylbutazone; phosphoric acid; phosphorus; phytolacca americana root; potassium sorbate; resorcinol; salicylic acid; sorbitol; stearyl alcohol; strychnos nux-vomica seed; taraxacum officinale; thyroid; xylitol",Chemstat,"Glycerinum, Taraxacum Officinale, Phytolacca Decandra, Arsenicum Album, Nitricum Acidum, Nux Vomica, Petroleum, Phosphoricum Acidum, Phosphorus, Acetylsalicylicum Acidum, Glonoinum, Insulinum (Human), Lithium Carbonicum, Thyroidinum (Suis), Aceticum Acidum, Benzoicum Acidum, Benzyl Alcohol, Boricum Acidum, Chlorinum, Cortisone Aceticum, Eugenol, Folliculinum, Isopropyl Palmitate, Lacticum Acidum, Petroleum Jelly, Phenyl Butazone, Plumbum Metallicum, Potassium Sorbate, Resorcinum, Salicylicum Acidum,",ORAL,LIQUID
+458020087,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+458020103,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+458020150,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+458020169,DPP4,alogliptin benzoate; metformin hydrochloride,alogliptin and metformin hydrochloride,alogliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+458020211,DPP4,alogliptin benzoate; metformin hydrochloride,alogliptin and metformin hydrochloride,alogliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+458020260,DPP4,alogliptin benzoate; pioglitazone hydrochloride,Alogliptin and Pioglitazone,Alogliptin Benzoate and Pioglitazone hydrochloride,ORAL,"TABLET, FILM COATED"
+458020351,DPP4,alogliptin benzoate; pioglitazone hydrochloride,Alogliptin and Pioglitazone,Alogliptin Benzoate and Pioglitazone hydrochloride,ORAL,"TABLET, FILM COATED"
+458020402,DPP4,alogliptin benzoate; pioglitazone hydrochloride,Alogliptin and Pioglitazone,Alogliptin Benzoate and Pioglitazone hydrochloride,ORAL,"TABLET, FILM COATED"
+458020499,DPP4,alogliptin benzoate; pioglitazone hydrochloride,Alogliptin and Pioglitazone,Alogliptin Benzoate and Pioglitazone hydrochloride,ORAL,"TABLET, FILM COATED"
+467080392,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+467080393,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+473350305,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+473350306,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+479180874,INSULIN,insulin human,AFREZZA,INSULIN HUMAN,RESPIRATORY (INHALATION),"POWDER, METERED"
+479180878,INSULIN,insulin human,AFREZZA,INSULIN HUMAN,RESPIRATORY (INHALATION),"POWDER, METERED"
+479180891,INSULIN,insulin human,AFREZZA,INSULIN HUMAN,RESPIRATORY (INHALATION),"POWDER, METERED"
+494830620,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,"TABLET, FILM COATED"
+494830621,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,"TABLET, FILM COATED"
+494830622,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,"TABLET, FILM COATED"
+494830623,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+494830624,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500900353,INSULIN,insulin human,HUMULIN R,Insulin human,PARENTERAL,"INJECTION, SOLUTION"
+500900403,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+500900495,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+500900502,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500900505,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500900876,INSULIN,insulin glargine,Lantus,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500900887,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500901006,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500901036,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500901276,INSULIN,insulin detemir,Levemir,insulin detemir,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500901375,INSULIN,insulin lispro,HUMALOG,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500901398,INSULIN,insulin glargine,Lantus Solostar,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500901494,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500901663,INSULIN,insulin lispro,Humalog,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500901664,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500901678,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500902030,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500902031,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500902081,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500902193,INSULIN,insulin glargine,TOUJEO,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500902272,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+500902492,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500902556,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500902853,GLP1,liraglutide,Victoza,liraglutide,SUBCUTANEOUS,INJECTION
+500903050,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500903064,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500903472,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500903481,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+500903482,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+500903483,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500903484,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500903491,INSULIN,insulin degludec,Tresiba,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500903527,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500903579,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500904068,INSULIN,insulin glargine,LANTUS SOLOSTAR,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904073,INSULIN,insulin lispro,Humalog,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904084,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500904085,INSULIN,insulin aspart,NOVOLOG MIX 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+500904086,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500904087,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500904177,INSULIN,insulin glargine,TOUJEO Max,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904257,GLP1,liraglutide,Saxenda,liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904364,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+500904383,DPP4,linagliptin,Tradjenta,linagliptin,ORAL,"TABLET, FILM COATED"
+500904384,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+500904488,INSULIN,insulin lispro,HUMALOG,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904492,SGLT2,empagliflozin,JARDIANCE,Empagliflozin,ORAL,"TABLET, FILM COATED"
+500904500,INSULIN,insulin aspart,NOVOLOG,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904503,GLP1,liraglutide,Victoza,liraglutide,SUBCUTANEOUS,INJECTION
+500904605,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+500904891,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500904892,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500904955,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904956,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500904959,INSULIN,insulin aspart,.Insulin Aspart Protamine and Insulin Aspart,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+500905029,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+500905034,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+500905040,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+500905052,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500905246,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500905391,INSULIN,insulin lispro,Insulin Lispro,Insulin lispro,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500905396,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500905397,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500905467,GLP1,dulaglutide,Trulicity,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500905502,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,SITAGLIPTIN and METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+500905504,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+500905547,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500905574,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+500905585,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+500905616,DPP4,metformin hydrochloride; sitagliptin phosphate,JANUMET,SITAGLIPTIN and METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+500905776,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+500905806,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+500905824,GLP1,semaglutide,WEGOVY,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500905949,GLP1,semaglutide,Ozempic,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500905993,DPP4,alogliptin benzoate; metformin hydrochloride,alogliptin and metformin hydrochloride,alogliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+500906051,GLP1,semaglutide,OZEMPIC,semaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906178,INSULIN,insulin glargine,Insulin Glargine Solostar,insulin glargine,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906196,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+500906322,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906384,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+500906386,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+500906391,INSULIN,insulin detemir,LEVEMIR,insulin detemir,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906393,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+500906394,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906412,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+500906414,INSULIN,insulin detemir,Levemir,insulin detemir,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906415,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906426,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906439,INSULIN,insulin glargine,REZVOGLAR KWIKPEN,Insulin glargine-aglr,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906452,SGLT2,empagliflozin,JARDIANCE,Empagliflozin,ORAL,"TABLET, FILM COATED"
+500906453,GLP1,dulaglutide,TRULICITY,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906456,GLP1,dulaglutide,TRULICITY,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906457,SGLT2,empagliflozin,JARDIANCE,Empagliflozin,ORAL,"TABLET, FILM COATED"
+500906473,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500906485,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500906507,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500906508,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500906515,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,TABLET
+500906516,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+500906565,INSULIN,insulin human,Novolin,Human Insulin,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+500906571,GLP1,dulaglutide,TRULICITY,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500906607,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+500906746,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+500906753,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500906754,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500906765,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+500906839,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500906848,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+500906849,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+500906852,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906856,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500906857,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500906858,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500906859,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500906873,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+500906874,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+500906910,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500906975,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500906996,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907010,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500907011,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500907013,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500907056,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+500907057,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+500907077,INSULIN,insulin degludec,TRESIBA,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907094,INSULIN,insulin degludec,TRESIBA,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907106,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500907107,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500907116,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500907175,INSULIN,insulin degludec,Insulin Degludec,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907176,INSULIN,insulin degludec,Insulin Degludec,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907187,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907197,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907246,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907247,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907278,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+500907280,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+500907372,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 750 mg,ORAL,"TABLET, EXTENDED RELEASE"
+500907373,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 750 mg,ORAL,"TABLET, EXTENDED RELEASE"
+500907404,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907405,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907406,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907407,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907408,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+500907433,INSULIN,insulin lispro,LYUMJEV,Insulin lispro-aabc,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907454,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+500907455,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+500907465,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500907501,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+500907514,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+500907534,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+500907535,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+500907576,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+500907577,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+500907578,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+500907579,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+500907586,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+500907587,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+500907588,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+500907589,GLP1,dulaglutide,TRULICITY,Dulaglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+500907595,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500907597,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+500907628,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907734,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907735,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907750,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+500907755,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907756,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907814,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+500907823,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+500907846,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+500907859,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+500907866,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500907868,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+500907877,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+500907878,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+500907908,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+500907918,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+502280105,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+502280106,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+502280107,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+502280445,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+502280446,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+502280503,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+502280504,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+502680358,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+502680359,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+502680360,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+502680361,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+502680362,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+502680550,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+502680551,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+504580140,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+504580141,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+504580540,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+504580541,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+504580542,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+504580543,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+504580940,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET XR,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+504580941,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET XR,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+504580942,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET XR,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+504580943,SGLT2,canagliflozin; metformin hydrochloride,INVOKAMET XR,canagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+507420633,METFORMIN,metformin hydrochloride,Metformin,metformin,ORAL,"TABLET, EXTENDED RELEASE"
+507420634,METFORMIN,metformin hydrochloride,Metformin,metformin,ORAL,"TABLET, EXTENDED RELEASE"
+512240007,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+512240107,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+514070059,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+514070620,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+514070621,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+514070656,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+514070657,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+516550077,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+516550106,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+516550120,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+516550180,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+516550337,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+516550368,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+516550383,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+516550489,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+516550492,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+516550555,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+516550556,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+516550559,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+516550565,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+516550566,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+516550644,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+516550649,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+516550659,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+516550810,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+516550853,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+516550942,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+516550966,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+528170385,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+528170820,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Oral Solution,Metformin Hydrochloride,ORAL,SOLUTION
+528170821,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Oral Solution,Metformin Hydrochloride,ORAL,SOLUTION
+537460218,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+537460219,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+537460220,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+551110320,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+551110321,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+551110322,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+551110328,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,TABLET
+551110329,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,TABLET
+551540410,DPP4,linagliptin,Tradjenta,linagliptin,ORAL,"TABLET, FILM COATED"
+551540411,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+551540412,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+551541425,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+551541426,SGLT2,canagliflozin,INVOKANA,canagliflozin,ORAL,"TABLET, FILM COATED"
+551544172,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+551545040,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+551545042,DPP4,sitagliptin phosphate,JANUVIA,sitagliptin,ORAL,"TABLET, FILM COATED"
+551546933,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+551547987,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+551548175,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+552890806,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+557000669,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+572370023,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+572370024,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+572370025,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+572370157,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+572370158,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+572370159,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+572370217,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+572370218,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+572370219,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+572370220,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+572370221,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+582640145,INSULIN,"arsenic trioxide; bos taurus adrenal cortex; bos taurus hypothalamus; bos taurus pituitary gland, posterior; long-(arg3)insulin-like growth factor-i; oyster shell calcium carbonate, crude; platinum; saw palmetto; somatropin; thyroid, unspecified",D-136,"somatropin, long-(arg3)insulin-like growth factor-i, arsenic trioxide, saw palmetto, platinum, oyster shell calcium carbonate, crude, bos taurus adrenal cortex, bos taurus pituitary gland, posterior, thyroid, unspecified, and bos taurus hypothalamus",SUBLINGUAL,SOLUTION
+586570726,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+586570727,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+596510042,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+596510043,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+596510154,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+596510155,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+596510156,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+596510157,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,Dapagliflozin and Metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+596510159,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+596510160,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+596510548,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+596510549,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+596510780,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+596510781,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+596510782,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+596510854,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+596510855,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+596510856,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+604290111,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+604290112,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+604290113,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+604290918,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+604290919,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+604290920,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+605050141,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+605050142,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+605054911,SGLT2,dapagliflozin,Dapagliflozin,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+605054912,SGLT2,dapagliflozin,Dapagliflozin,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+606870143,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+606870155,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+606870162,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+606870391,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+606870560,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+606870673,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+606870684,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+606870690,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+606870701,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+606870768,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+606870881,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+606870905,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+607600793,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+607600794,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+607600800,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+607600845,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+614420115,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+614420116,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+614420117,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+621350453,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+621350454,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+621350455,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+621350583,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+621350584,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+621350585,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+621350680,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+621350681,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+621350682,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+621350683,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+621350684,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+621350731,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and metformin hcl,Glipizide and metformin hcl,ORAL,"TABLET, FILM COATED"
+621350732,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and metformin hcl,Glipizide and metformin hcl,ORAL,"TABLET, FILM COATED"
+621350733,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and metformin hcl,Glipizide and metformin hcl,ORAL,"TABLET, FILM COATED"
+621350804,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,PIOGLITAZONE HYDROCHLORIDE,ORAL,TABLET
+621350805,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,PIOGLITAZONE HYDROCHLORIDE,ORAL,TABLET
+621350806,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,PIOGLITAZONE HYDROCHLORIDE,ORAL,TABLET
+621350946,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+621350947,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+621350948,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+621850056,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; echinacea angustifolia whole; gamboge; gelsemium sempervirens root; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach; vincetoxicum hirundinaria root",WLP40,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Cerebrum Suis, Hepar Suis, Kidney Suis, Methylcobalamin, Pancreas Suis, Stomach (Suis), AACG-A, AACG-B, Calcarea Carbonica, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, Gambogia, 7-oxo-dehydroepiandrosterone-acetate (7-KETO), Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+621850058,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; cynanchum vincetoxicum root; echinacea angustifolia whole; gamboge; graphite; insulin pork; lactic acid, l-; methylcobalamin; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa hypothalamus; sus scrofa pancreas",Professional Weight Maintenance,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Hepar Suis, Kidney (Suis), Methylcobalamin, Gambogia, Graphites, Nux Vomica, Phytolacca Decandra, 7-OXO-Dehydroepiandrosterone 3-Acetate (7-Keto), Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Pancreas Suis, Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+622070440,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Tablet,ORAL,TABLET
+622070441,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Tablet,ORAL,TABLET
+622070442,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Tablet,ORAL,TABLET
+622070491,METFORMIN,metformin hydrochloride,Metformin ER 500 mg,Metformin ER 500 mg,ORAL,TABLET
+622070492,METFORMIN,metformin hydrochloride,Metformin ER 750 mg,Metformin ER 750 mg,ORAL,TABLET
+622070496,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+622070497,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+623320392,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+623320393,SGLT2,dapagliflozin,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+625590315,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+625590316,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+627560142,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+627560143,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+630831556,INSULIN,insulin glargine,Insulin,Insulin,ORAL,LIQUID
+630832019,INSULIN,chromium; insulin glulisine; lycopodium clavatum spore; pancrelipase amylase; phosphoric acid; radium bromide; uranyl nitrate hexahydrate; vanadium,DNA Insulin Drops,DNA Insulin Drops,ORAL,LIQUID
+630832146,INSULIN,".gamma.-aminobutyric acid; amaryllis belladonna whole; ambergris; barium carbonate; barium chloride dihydrate; beef kidney; beef liver; bos taurus brain; bos taurus hypothalamus; bos taurus pancreas; bovine tuberculin; coffea arabica seed, roasted; datura stramonium; ginkgo; gonorrheal urethral secretion human; insulin glulisine; lycopodium clavatum spore; phosphorus; silver nitrate; sus scrofa pineal gland; thuja occidentalis leaf; veratrum album root",Attention Deficit Mild Drops,Attention Deficit Mild Drops,ORAL,LIQUID
+630832147,INSULIN,".gamma.-aminobutyric acid; amaryllis belladonna whole; ambergris; barium carbonate; barium chloride dihydrate; beef kidney; beef liver; bos taurus brain; bos taurus hypothalamus; bos taurus pancreas; bovine tuberculin; bufo bufo cutaneous gland; coffea arabica seed, roasted; datura stramonium; ginkgo; gonorrheal urethral secretion human; hyoscyamus niger; insulin glulisine; lycopodium clavatum spore; lycosa tarantula; phosphorus; silver nitrate; sus scrofa pineal gland; thuja occidentalis leaf; veratrum album root",Attention Deficit Severe Drops,Attention Deficit Severe Drops,ORAL,LIQUID
+630833037,INSULIN,bos taurus pancreas; chionanthus virginicus bark; chromium; fenugreek seed; gymnema sylvestre leaf; hexaplex trunculus hypobranchial gland juice; insulin glulisine; lycopodium clavatum spore; phosphoric acid; phosphorus; rhus aromatica root bark; silver nitrate; sulfur; syzygium cumini seed; trillium erectum root; uranyl nitrate hexahydrate; vanadium; zinc,Pancreas DB Liquescence,Pancreas DB Liquescence,ORAL,LIQUID
+631870238,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+631870239,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+631870486,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+631870641,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+631870659,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+631870667,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+631870698,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+631870779,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+631870811,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+631870848,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+631870993,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+633040026,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+633040027,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+633040028,SGLT2,dapagliflozin; metformin hydrochloride,Dapagliflozin and Metformin Hydrochloride,Dapagliflozin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+636291398,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+636293043,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+636293253,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+636294866,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+636294946,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+636295698,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+636295934,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+636298501,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+636298502,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+636298503,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+636298504,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+636299147,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+643800167,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+643800168,MEGLITINIDE,nateglinide,Nateglinide,nateglinide,ORAL,TABLET
+643800758,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+643800759,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+643800760,AGI,acarbose,Acarbose,acarbose,ORAL,TABLET
+647640123,DPP4,alogliptin benzoate; pioglitazone hydrochloride,OSENI,alogliptin and pioglitazone,ORAL,"TABLET, FILM COATED"
+647640125,DPP4,alogliptin benzoate,Nesina,alogliptin,ORAL,"TABLET, FILM COATED"
+647640151,TZD,pioglitazone hydrochloride,Actos,pioglitazone,ORAL,TABLET
+647640158,TZD,metformin hydrochloride; pioglitazone hydrochloride,Actoplus Met,pioglitazone and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+647640250,DPP4,alogliptin benzoate,Nesina,alogliptin,ORAL,"TABLET, FILM COATED"
+647640251,DPP4,alogliptin benzoate; pioglitazone hydrochloride,OSENI,alogliptin and pioglitazone,ORAL,"TABLET, FILM COATED"
+647640253,DPP4,alogliptin benzoate; pioglitazone hydrochloride,OSENI,alogliptin and pioglitazone,ORAL,"TABLET, FILM COATED"
+647640254,DPP4,alogliptin benzoate; pioglitazone hydrochloride,OSENI,alogliptin and pioglitazone,ORAL,"TABLET, FILM COATED"
+647640301,TZD,pioglitazone hydrochloride,Actos,pioglitazone,ORAL,TABLET
+647640302,TZD,glimepiride; pioglitazone hydrochloride,Duetact,pioglitazone and glimepiride,ORAL,TABLET
+647640304,TZD,glimepiride; pioglitazone hydrochloride,Duetact,pioglitazone and glimepiride,ORAL,TABLET
+647640335,DPP4,alogliptin benzoate; metformin hydrochloride,KAZANO,alogliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+647640337,DPP4,alogliptin benzoate; metformin hydrochloride,KAZANO,alogliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+647640451,TZD,pioglitazone hydrochloride,Actos,pioglitazone,ORAL,TABLET
+647640625,DPP4,alogliptin benzoate,Nesina,alogliptin,ORAL,"TABLET, FILM COATED"
+649800279,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+649800280,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+649800281,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+651620178,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+651620179,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+658410027,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+658410039,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+658410659,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658410660,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658410661,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658410809,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+658410810,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+658410811,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+658410824,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+658410825,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+658410826,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+658410832,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+658410833,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+658410834,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+658620008,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620009,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620010,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620080,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620081,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620082,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620512,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+658620513,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+658620514,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+658620525,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620526,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,Pioglitazone Hydrochloride and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+658620579,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+658620580,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+658620581,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+658620670,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+658620671,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+658620672,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+658620825,DPP4,saxagliptin hydrochloride,Saxagliptin,Saxagliptin,ORAL,"TABLET, FILM COATED"
+658620826,DPP4,saxagliptin hydrochloride,Saxagliptin,Saxagliptin,ORAL,"TABLET, FILM COATED"
+662670099,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+662670103,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+666890318,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,SOLUTION
+669930361,SGLT2,dapagliflozin propanediol; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+669930362,SGLT2,dapagliflozin propanediol; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+669930456,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+669930457,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+669930821,TZD,glimepiride; pioglitazone hydrochloride,pioglitazone and glimepiride,pioglitazone and glimepiride,ORAL,TABLET
+669930822,TZD,glimepiride; pioglitazone hydrochloride,pioglitazone and glimepiride,pioglitazone and glimepiride,ORAL,TABLET
+670460298,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+670461516,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+670461554,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+670461556,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+670461557,METFORMIN,metformin hydrochloride,Metformin,metformin,ORAL,"TABLET, EXTENDED RELEASE"
+670461584,METFORMIN,metformin hydrochloride,Metformin,metformin,ORAL,"TABLET, EXTENDED RELEASE"
+670461594,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+670461608,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+670461620,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+672961701,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+678770159,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+678770217,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+678770218,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+678770221,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+678770413,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+678770414,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+678770561,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+678770562,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+678770563,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+678770608,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+678770609,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+678770619,SGLT2,dapagliflozin; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+678770620,SGLT2,dapagliflozin; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+678770621,SGLT2,dapagliflozin; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+678770622,SGLT2,dapagliflozin; metformin hydrochloride,dapagliflozin and metformin hydrochloride,dapagliflozin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+678770930,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+678770931,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+678770932,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+680010584,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680010585,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680010586,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680120002,METFORMIN,metformin hydrochloride,Glumetza,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+680120003,METFORMIN,metformin hydrochloride,Glumetza,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+680120004,METFORMIN,metformin hydrochloride,Glumetza,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+680711419,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+680712228,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680712264,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680712373,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680712385,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680713111,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+680713452,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+680713495,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+680713518,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+680713526,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+680713531,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+680713541,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+680713548,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680713575,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+680713639,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680713677,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+680713697,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+680713702,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+680713739,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+680713833,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+680713900,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+680713950,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+680713974,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680713976,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+680714085,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714124,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714223,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714232,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714643,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714695,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+680714718,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+680714857,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714939,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+680714964,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680715030,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+680715199,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680715210,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680715215,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+680715217,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+680715245,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+680840326,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680840327,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680840788,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+680940480,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+680940580,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+680940688,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+680940804,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+680940904,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+681800336,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+681800337,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+681800338,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+681800339,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+683820184,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+683820185,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+683820186,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+683820653,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+683820654,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+683820655,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide and metformin hydrochloride,glyburide and metformin hydrochloride,ORAL,TABLET
+683820656,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+683820657,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+683820658,SULFONYLUREA,glyburide,glyburide,glyburide,ORAL,TABLET
+683820721,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, FILM COATED"
+683820722,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, FILM COATED"
+683820758,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+683820759,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+683820760,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+684620520,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+684620521,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+684620726,DPP4,saxagliptin hydrochloride,SAXAGLIPTIN,SAXAGLIPTIN,ORAL,"TABLET, FILM COATED"
+684620727,DPP4,saxagliptin hydrochloride,SAXAGLIPTIN,SAXAGLIPTIN,ORAL,"TABLET, FILM COATED"
+686450574,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+686450575,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+686450582,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,TABLET
+686450583,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,TABLET
+686450584,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,TABLET
+686450595,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+686820018,METFORMIN,metformin hydrochloride,Metformin hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+686820021,METFORMIN,metformin hydrochloride,Metformin hydrochloride,metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+687880141,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687880142,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687884017,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687884020,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687884061,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687884073,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+687884076,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+687887180,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687887205,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+687887511,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+687887514,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+687887856,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+687887901,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+687888138,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687888341,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687888430,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+687888432,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+687888487,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+687888495,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+687888498,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687888508,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+687888512,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+687888520,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+687888528,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+687888532,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+687888560,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+687888564,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+687888600,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687888603,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+687888634,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687888652,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+687888728,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+687888756,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+687888791,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+687888814,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+687888866,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+687888903,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+690970388,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+690970389,SGLT2,dapagliflozin propanediol,DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+690970910,GLP1,liraglutide,liraglutide,liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+690970920,GLP1,liraglutide,LIRAGLUTIDE,LIRAGLUTIDE,SUBCUTANEOUS,"INJECTION, SOLUTION"
+692382125,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+692382126,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+693110005,INSULIN,"7-keto-dehydroepiandrosterone; adenosine triphosphate disodium; apc-356433; apc-356434; cynanchum vincetoxicum root; echinacea angustifolia; gamboge; gelsemium sempervirens root; glucagon; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach",Weight Management Support,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Cerebrum (Suis), Hepar Suis, Kidney (Suis), Methylcobalamin, Pancreas Suis, Stomach (Suis), Aacg-A, Aacg-B, Calcarea Carbonica, Gambogia, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, 7-Keto (3-Acetyl-7-Oxo-Dehydroepiandrosterone), Adenosinum Triphosphoricum Dinatrum, Glucagon, Insulinum, Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+693150410,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+693670180,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+693670181,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+693670182,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+693670303,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+693670304,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+693670305,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+693670381,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+693670382,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+693670383,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+693670412,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+693670413,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+694520380,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Oral Solution,Metformin Hydrochloride,ORAL,SOLUTION
+695840309,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+695840310,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+698440124,SULFONYLUREA,glipizide,GLIPIZIDE,glipizide-tablets,ORAL,TABLET
+698440125,SULFONYLUREA,glipizide,GLIPIZIDE,glipizide-tablets,ORAL,TABLET
+700100063,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+700100064,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+700100065,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+700100491,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+700100492,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 750 mg,ORAL,"TABLET, EXTENDED RELEASE"
+700100496,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+700100497,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+701211685,GLP1,exenatide,Exenatide,Exenatide,SUBCUTANEOUS,INJECTION
+701211686,GLP1,exenatide,Exenatide,Exenatide,SUBCUTANEOUS,INJECTION
+702470018,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+702470019,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Extended-Release Tablets,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+703770023,SGLT2,"dapagliflozin 2,3-butanediol monohydrate",DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+703770024,SGLT2,"dapagliflozin 2,3-butanediol monohydrate",DAPAGLIFLOZIN,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+703770094,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+703770095,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+705180373,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin Hydrochloride,Glipizide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+705180552,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+705180579,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+705181063,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+705181149,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+705181848,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+705181951,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+705182119,INSULIN,insulin aspart,NovoLog Mix 70/30,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+705182129,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+705182308,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+705182609,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+705182709,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+705182833,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+705183084,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+705183101,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+705183130,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+705183236,INSULIN,insulin aspart,Insulin Aspart Protamine and Insulin Aspart,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+705183504,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+705183570,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+705183645,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+705183865,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+705183896,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+705183898,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+705184035,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+705184128,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+705184163,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+705184262,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+705184275,INSULIN,insulin lispro,ADMELOG,insulin lispro,SUBCUTANEOUS,"INJECTION, SOLUTION"
+705184369,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+705184370,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+705184479,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+705184485,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+705184486,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+705184519,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+705184614,SGLT2,dapagliflozin propanediol,FARXIGA,DAPAGLIFLOZIN,ORAL,"TABLET, FILM COATED"
+705184651,METFORMIN,metformin hydrochloride,Metformin,metformin,ORAL,"TABLET, EXTENDED RELEASE"
+705184652,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+705580006,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; cynanchum vincetoxicum root; echinacea angustifolia; gamboge; gelsemium sempervirens root; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach",Weight Management,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus (Suis), Cerebrum Suis, Hepar Suis, Kidney (Suis), Methylcobalamin, Pancreas Suis, Stomach (Suis), AACG-A, AACG-B, Calcarea Carbonica, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, Gambogia, 7-OXO-Dehydroepiandrosterone 3-acetate (7-KETO), Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+707101240,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707101241,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707101242,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707101380,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707101381,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707101786,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707101787,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707101804,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707101805,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707101806,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707101899,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707101900,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707101901,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707101986,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and metformin hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707101987,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and metformin hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707102036,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707102037,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707102038,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707480101,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+707480102,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+707480103,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+707480104,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+707480105,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707480106,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707480346,GLP1,liraglutide,Liraglutide,Liraglutide,SUBCUTANEOUS,INJECTION
+707711015,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, FILM COATED"
+707711016,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, FILM COATED"
+707711714,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707711715,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,TABLET
+707711770,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707711771,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707711772,DPP4,sitagliptin,ZITUVIO,Sitagliptin,ORAL,TABLET
+707711790,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707711791,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707711792,DPP4,sitagliptin,Sitagliptin,Sitagliptin,ORAL,TABLET
+707711859,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707711860,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707711869,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and metformin hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707711870,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and metformin hydrochloride,Sitagliptin and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+707711879,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707711880,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707711881,DPP4,metformin hydrochloride; sitagliptin,ZITUVIMET XR,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707711886,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707711887,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+707711888,DPP4,metformin hydrochloride; sitagliptin,Sitagliptin and Metformin Hydrochloride,sitagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+708820124,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+708820125,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+710930132,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+710930133,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+710930134,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+712050041,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+712050141,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+712050186,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+712050270,SULFONYLUREA,glipizide; metformin hydrochloride,Glipizide and Metformin HCl,Glipizide and Metformin HCl,ORAL,"TABLET, FILM COATED"
+712050548,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+712050555,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+712050562,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+712050567,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+712050622,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+712050686,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+712050773,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+712050779,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+712050783,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+712050784,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+712050882,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+712050883,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+712050884,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+712050935,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+712050936,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+712050937,AGI,miglitol,Miglitol,Miglitol,ORAL,"TABLET, COATED"
+712090009,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+712090010,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+712090011,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+712090030,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, COATED"
+712090031,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, COATED"
+712880563,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+713350069,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+713350150,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+713350180,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713350293,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+713350360,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+713350484,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713350618,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713350720,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+713350776,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+713350886,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+713350889,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+713350930,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713350967,SULFONYLUREA,glyburide; metformin hydrochloride,Glyburide and Metformin Hydrochloride,Glyburide and Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+713351031,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+713351042,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+713351072,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+713351130,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+713351298,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+713351333,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+713351343,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+713351759,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+713351785,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+713351833,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+713351834,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+713351835,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+713351885,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713351886,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713351983,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+713352224,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+713352245,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+713352353,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+713352354,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+713352367,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713352409,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713352466,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+713352504,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+713352508,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+713352520,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713352524,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 750 mg,ORAL,"TABLET, EXTENDED RELEASE"
+713352528,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713352533,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+713352540,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713352554,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+713352561,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713352568,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+713352593,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+713352598,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+713352694,SULFONYLUREA,glyburide; metformin hydrochloride,glyburide-metformin hydrochloride,glyburide-metformin hydrochloride,ORAL,TABLET
+713352771,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+713353019,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone and metformin hydrochloride,Pioglitazone and metformin hydrochloride,ORAL,TABLET
+713353020,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazone and metformin hydrochloride,Pioglitazone and metformin hydrochloride,ORAL,TABLET
+713359614,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+713359654,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713359655,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+713359664,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+713359683,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+713359725,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+713359742,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+713359752,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100105,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+716100175,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+716100177,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+716100236,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+716100300,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+716100447,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+716100454,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+716100495,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+716100533,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100554,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100578,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100587,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100613,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,TABLET
+716100652,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100661,DPP4,alogliptin benzoate,Alogliptin,Alogliptin,ORAL,"TABLET, FILM COATED"
+716100666,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100668,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+716100672,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+716100673,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+716100680,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+716100740,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100837,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100858,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100867,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+716100900,SGLT2,empagliflozin,Jardiance,Empagliflozin,ORAL,"TABLET, FILM COATED"
+716100917,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+716100918,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+716100920,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+716100923,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+716100929,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+716100937,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+716100941,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+716560017,METFORMIN,metformin hydrochloride,Metformin Hydrochloride Oral Solution,Metformin Hydrochloride,ORAL,SOLUTION
+717090110,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+717090111,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+717090112,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, FILM COATED"
+717810003,INSULIN,"acetic acid; arsenic trioxide; aspirin; benzoic acid; benzyl alcohol; boric acid; chlorine; corticotropin; cortisone acetate; estrone; eugenol; glycerin; insulin pork; isopropyl palmitate; kerosene; lactic acid, dl-; lead; lithium carbonate; nitric acid; nitroglycerin; petrolatum; phenylbutazone; phosphoric acid; phosphorus; phytolacca americana root; potassium sorbate; resorcinol; salicylic acid; sorbitol; stearyl alcohol; strychnos nux-vomica seed; sus scrofa thyroid; taraxacum officinale; xylitol",Homeoplex D,"Glycerinum, Phytolacca Decandra, Taraxacum Officinale, Arsenicum Album, Nitricum Acidum, Nux Vomica, Petroleum, Phosphoricum Acidum, Phosphorus, Acetylsalicylicum Acidum, Glonoinum, Insulinum (Suis), Lithium Carbonicum, Thyroidinum (Suis), Salicylicum Acidum, Adrenocorticotrophin, Cortisone Aceticum, Eugenol, Stearyl Alcohol, Xylitol, Folliculinum, Benzoicum Acidum, Chlorinum, Potassium Sorbate, Sorbitol, Resorcinum, Benzyl Alcohol, Lacticum Acidum, Isopropyl Palmitate, Boricum Acidum, Aceticum Acidum,",ORAL,LIQUID
+719210214,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+719210215,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+719210216,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+719210420,SGLT2,dapagliflozin,DAPAGLIFLOZIN,Dapagliflozin,ORAL,TABLET
+719210421,SGLT2,dapagliflozin,DAPAGLIFLOZIN,Dapagliflozin,ORAL,TABLET
+721621293,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+721621522,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+721621523,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+721622102,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+721622103,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+721622215,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+721622424,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+721622497,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazole and metformin hydrochloride,Pioglitazole and metformin hydrochloride,ORAL,TABLET
+721622498,TZD,metformin hydrochloride; pioglitazone hydrochloride,Pioglitazole and metformin hydrochloride,Pioglitazole and metformin hydrochloride,ORAL,TABLET
+721622558,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+721622614,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+721890064,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+721890105,TZD,pioglitazone hydrochloride,PIOGLITAZONE,PIOGLITAZONE,ORAL,TABLET
+721890150,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+721890219,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+721890220,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+721890221,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,TABLET
+721890485,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+721890585,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+721890617,METFORMIN,metformin hydrochloride,Metformin HCL,Metformin HCL,ORAL,TABLET
+721890635,METFORMIN,metformin hydrochloride,Metformin HCL,Metformin HCL,ORAL,TABLET
+721890658,METFORMIN,metformin hydrochloride,Metformin HCL,Metformin HCL,ORAL,"TABLET, FILM COATED"
+721980001,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; echinacea angustifolia; gamboge; gelsemium sempervirens root; glucagon; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach; vincetoxicum hirundinaria root",Metabolism Manager,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus Suis, Cerebrum Suis, Hepar Suis, Kidney (Suis), Methylcobalamin, Pancreas Suis, Stomach (Suis), AACG-A, AACG-B, Calcarea Carbonica, Gambogia, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, 7-oxo-dehydroepiandrosterone-3Beta-acetate (7-KETO), Adenosinum Triphosphoricum Dinatrum, Glucagon, Insulinum (Suis), Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+721980004,INSULIN,"7-oxodehydroepiandrosterone 3-acetate; adenosine triphosphate disodium; apc-356433; apc-356434; echinacea angustifolia; gamboge; gelsemium sempervirens root; graphite; insulin pork; lactic acid, l-; methylcobalamin; oyster shell calcium carbonate, crude; phytolacca americana root; pork kidney; pork liver; proteus vulgaris; strychnos nux-vomica seed; sus scrofa cerebrum; sus scrofa hypothalamus; sus scrofa pancreas; sus scrofa stomach; vincetoxicum hirundinaria root",Metabolism Manager,"Asclepias Vincetoxicum, Echinacea (Angustifolia), Hypothalamus Suis, Cerebrum Suis, Hepar Suis, Kidney (Suis), Methylcobalamin, Pancreas Suis, Stomach (Suis), AACG-A, AACG-B, Calcarea Carbonica, Gambogia, Gelsemium Sempervirens, Graphites, Nux Vomica, Phytolacca Decandra, 7-oxo-dehydroepiandrosterone-3Beta-acetate (7-KETO), Adenosinum Triphosphoricum Dinatrum, Insulinum (Suis), Sarcolacticum Acidum, Proteus (Vulgaris)",ORAL,LIQUID
+722050407,DPP4,linagliptin; metformin hydrochloride,Linagliptin and metformin hydrochloride,Linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+722050408,DPP4,linagliptin; metformin hydrochloride,Linagliptin and metformin hydrochloride,Linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+722050409,DPP4,linagliptin; metformin hydrochloride,Linagliptin and metformin hydrochloride,Linagliptin and metformin hydrochloride,ORAL,"TABLET, FILM COATED"
+722050432,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+722050433,SGLT2,dapagliflozin,Dapagliflozin,Dapagliflozin,ORAL,"TABLET, FILM COATED"
+722050434,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+722050435,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+722050436,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+722050437,SGLT2,dapagliflozin; metformin hydrochloride,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,DAPAGLIFLOZIN AND METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED, EXTENDED RELEASE"
+722050438,DPP4,dapagliflozin; saxagliptin hydrochloride dihydrate,DAPAGLIFLOZIN AND SAXAGLIPTIN,DAPAGLIFLOZIN AND SAXAGLIPTIN,ORAL,"TABLET, FILM COATED"
+722410002,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, COATED"
+722410003,MEGLITINIDE,nateglinide,Nateglinide,Nateglinide,ORAL,"TABLET, COATED"
+722410038,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+722410039,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+722410040,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+723360064,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+723360095,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,TABLET
+723360641,SULFONYLUREA,glimepiride,Glimepiride 3 mg,Glimepiride,ORAL,TABLET
+725720422,INSULIN,insulin glargine,INSULIN GLARGINE,insulin glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+725720424,INSULIN,insulin glargine,INSULIN GLARGINE,insulin glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+725780035,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+725780036,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+726030745,GLP1,liraglutide,Liraglutide,liraglutide,SUBCUTANEOUS,INJECTION
+726030810,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+726030811,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+726030812,MEGLITINIDE,repaglinide,Repaglinide,Repaglinide,ORAL,TABLET
+726640227,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+726640228,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+727890009,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890048,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+727890105,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890106,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890130,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+727890131,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+727890132,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+727890133,AGI,acarbose,Acarbose,Acarbose,ORAL,TABLET
+727890189,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+727890192,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+727890370,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+727890400,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890409,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,TABLET
+727890451,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890454,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890455,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890463,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+727890464,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+727890472,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890510,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+727890531,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+727890548,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+727890551,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+727890561,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+728880115,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+728880116,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+728880117,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+728880231,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+730700100,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+730700102,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+730700103,INSULIN,insulin aspart,Insulin Aspart,insulin aspart,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+730700200,INSULIN,insulin aspart,Insulin Aspart Protamine and Insulin Aspart,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+730700203,INSULIN,insulin aspart,Insulin Aspart Protamine and Insulin Aspart,insulin aspart,SUBCUTANEOUS,"INJECTION, SUSPENSION"
+730700400,INSULIN,insulin degludec,Insulin Degludec,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+730700403,INSULIN,insulin degludec,Insulin Degludec,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+730700503,INSULIN,insulin degludec,Insulin Degludec,insulin degludec,SUBCUTANEOUS,"INJECTION, SOLUTION"
+758340202,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+758340203,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+758340204,SULFONYLUREA,glyburide,GLYBURIDE,GLYBURIDE,ORAL,TABLET
+758340205,MEGLITINIDE,nateglinide,NATEGLINIDE,NATEGLINIDE,ORAL,"TABLET, COATED"
+758340206,MEGLITINIDE,nateglinide,NATEGLINIDE,NATEGLINIDE,ORAL,"TABLET, COATED"
+763850128,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+763850129,METFORMIN,metformin hydrochloride,Metformin hydrochloride,Metformin hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+804250435,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+804250437,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+804250549,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+816070018,GLP1,liraglutide,LIRAGLUTIDE,LIRAGLUTIDE,SUBCUTANEOUS,"INJECTION, SOLUTION"
+816070019,GLP1,liraglutide,liraglutide,liraglutide,SUBCUTANEOUS,"INJECTION, SOLUTION"
+820090046,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Tablet,ORAL,TABLET
+820090047,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride Tablet,ORAL,TABLET
+820090103,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+820090104,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+820090105,TZD,pioglitazone hydrochloride,PIOGLITAZONE HYDROCHLORIDE,pioglitazone hydrochloride,ORAL,TABLET
+820090117,METFORMIN,metformin hydrochloride,Metformin ER 500 mg,Metformin ER 500 mg,ORAL,TABLET
+820090118,METFORMIN,metformin hydrochloride,Metformin ER 750 mg,Metformin ER 750 mg,ORAL,TABLET
+820090174,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+820090175,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, FILM COATED"
+820090180,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+820090181,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+828040065,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+828040111,TZD,pioglitazone hydrochloride,Pioglitazone,Pioglitazone,ORAL,TABLET
+828040140,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+828040147,METFORMIN,metformin hydrochloride,Metformin,Metformin ER 500 mg,ORAL,"TABLET, EXTENDED RELEASE"
+828040148,METFORMIN,metformin hydrochloride,METFORMIN HYDROCHLORIDE EXTENDED RELEASE,METFORMIN HYDROCHLORIDE,ORAL,"TABLET, EXTENDED RELEASE"
+828040150,SULFONYLUREA,glyburide,Glyburide,Glyburide,ORAL,TABLET
+828040174,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+828040195,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, EXTENDED RELEASE"
+828040959,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+828040960,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,TABLET
+828680025,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+828680035,SULFONYLUREA,glipizide,Glipizide,Glipizide,ORAL,"TABLET, EXTENDED RELEASE"
+828680042,SULFONYLUREA,glimepiride,Glimepiride,Glimepiride,ORAL,TABLET
+828680049,METFORMIN,metformin hydrochloride,Metformin HCl,Metformin HCl,ORAL,TABLET
+830270023,INSULIN,herring sperm dna; insulin human; lycopodium clavatum spore; pancrelipase; phosphoric acid; radium bromide; uranyl nitrate hexahydrate,DNA Pancreas Formula,"Lycopodium Clavatum, Pancreatinum, DNA, Insulinum, Phosphoricum Acidum, Uranium Nitricum, Radium Bromatum",ORAL,SPRAY
+830270026,INSULIN,chionanthus virginicus root bark; chromium; chromium picolinate; cinnamon; fenugreek seed; gymnema sylvestre leaf; herring sperm dna; hexaplex trunculus hypobranchial gland juice; insulin human; lycopodium clavatum spore; phosphoric acid; phosphorus; pork liver; rhus aromatica root bark; silver nitrate; sulfur; sus scrofa pancreas; syzygium cumini seed; uranyl nitrate hexahydrate; vanadium; zinc,Pancreas Liquescence,"Cinnamomum, Gymnema Sylvestre, Phosphoricum Acidum, Syzygium Jambolanum, Trigonella Foenum-Graceum, Argentum Nitricum, Chionanthus Virginica, Hepar Suis, Pancreas Suis, Rhus Aromatica, Sulphur, Lycopodium Clavatum, Chromium Picolinate, Chromium Metallicum, Phosphorus, Vanadium Metallicum, Zincum Metallicum, Murex Purpurea, DNA, Insulinum (Human), Uranium Nitricum",ORAL,LIQUID
+830270135,INSULIN,herring sperm dna; insulin human; lycopodium clavatum spore; phosphoric acid; radium bromide; sus scrofa pancreas; uranyl nitrate hexahydrate,DNA Pancreas Formula,"Lycopodium Clavatum, Pancreas Suis, DNA, Insulinum, Phosphoricum Acidum, Radium Bromatum, Uranium Nitricum",ORAL,SPRAY
+830270302,INSULIN,herring sperm dna; insulin human; lycopodium clavatum spore; phosphoric acid; radium bromide; sus scrofa pancreas; uranyl nitrate hexahydrate,DNA Pancreas Formula,"Lycopodium Clavatum, Pancreas Suis, DNA, Insulinum (Human), Phosphoricum Acidum, Radium Bromatum, Uranium Nitricum",ORAL,SPRAY
+832300001,INSULIN,"aprinocarsen; arginine; beef liver; black cohosh; bos taurus hypothalamus; bos taurus ovary; bos taurus pineal gland; bos taurus pituitary gland, posterior; bos taurus thymus; causticum; estradiol; estrogens, esterified; estrone; graphite; human placental tissue; hydrocortisone; insulin-like growth factor 1 receptor; insulin-like growth factor-2; lilium lancifolium whole flowering; oyster shell calcium carbonate, crude; phytolacca americana root; potassium phosphate, unspecified form; prasterone; progesterone; rna-binding protein 10; sanguinaria canadensis root; scrophularia nodosa whole; sepia officinalis juice; somatropin; sulfur; sus scrofa adrenal gland; sus scrofa ovary; testosterone",Dr Dale Wellness NU Fem 1 2 3 All In One Topical Homeopathic,"DHEA,Adrenal Cortisol,Glandula Suprarenalis suis,Human Growth Hormone,IGF-I,IGF-II ,Hypothalamus,Pituitary,Placenta,Liver,Thymus,RNA,DNA,Estrogenium,Estradiolinum,Sanguinara Candensis,Oophorinum,Progesteronium,Pitituarinum,Pineal,Folliculinum,Ovarinum,Cheladonium,Sulphur,Sepia,Lagenine ,Testosterone,Cimicifuga black cohosh,Lilium tigrinum,Graphites,Kali Phosphoricum ,Causticum,Calcarea Carbonica,Phytolacca,Scrophularia Nodosa",TOPICAL,GEL
+832570007,INSULIN,insulin aspart,KIRSTY,insulin aspart-xjhz,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+832570008,INSULIN,insulin aspart,KIRSTY,insulin aspart-xjhz,INTRAVENOUS; SUBCUTANEOUS,"INJECTION, SOLUTION"
+832570011,INSULIN,insulin glargine,SEMGLEE,insulin glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+832570012,INSULIN,insulin glargine,SEMGLEE,insulin glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+832570014,INSULIN,insulin glargine,Insulin Glargine,insulin Glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+832570015,INSULIN,insulin glargine,Insulin Glargine,insulin Glargine-yfgn,SUBCUTANEOUS,"INJECTION, SOLUTION"
+833010008,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+833010009,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
+833010010,METFORMIN,metformin hydrochloride,Metformin Hydrochloride,Metformin Hydrochloride,ORAL,"TABLET, COATED"
